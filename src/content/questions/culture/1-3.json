@@ -1,0 +1,122 @@
+{
+  "id": "culture-1-3",
+  "theme": "culture",
+  "etape": 1,
+  "lecon": 3,
+  "titre": "Les grands airs",
+  "intro": "Le paon dresse sa crête : dans la clairière, quelqu’un accorde un violon.",
+  "epreuve": false,
+  "questions": [
+    {
+      "id": "cul-mus-0001",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Qui a composé Les Quatre Saisons ?",
+      "choix": [
+        "Wolfgang Amadeus Mozart",
+        "Ludwig van Beethoven",
+        "Georges Bizet",
+        "Antonio Vivaldi"
+      ],
+      "juste": 3,
+      "explication": "Ces quatre concertos sont publiés dans les années 1720. À Venise, on surnommait Vivaldi « le Prêtre roux ».",
+      "source": "Larousse, Dictionnaire de la musique, article « Antonio Vivaldi »"
+    },
+    {
+      "id": "cul-mus-0002",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Dans quelle ville naît Mozart, en 1756 ?",
+      "choix": [
+        "Salzbourg",
+        "Bonn",
+        "Vienne",
+        "Venise"
+      ],
+      "juste": 0,
+      "explication": "Mozart naît à Salzbourg et meurt à Vienne en 1791, avant ses 36 ans. Bonn est la ville de Beethoven.",
+      "source": "Larousse, encyclopédie en ligne, article « Wolfgang Amadeus Mozart » ; Larousse, encyclopédie en ligne, article « Ludwig van Beethoven »"
+    },
+    {
+      "id": "cul-mus-0003",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quel compositeur a continué d’écrire malgré sa surdité ?",
+      "choix": [
+        "Georges Bizet",
+        "Wolfgang Amadeus Mozart",
+        "Antonio Vivaldi",
+        "Ludwig van Beethoven"
+      ],
+      "juste": 3,
+      "explication": "Les premières crises commencent vers 1798. Sa Neuvième Symphonie n’est créée qu’en 1824.",
+      "source": "Larousse, encyclopédie en ligne, article « Ludwig van Beethoven »"
+    },
+    {
+      "id": "cul-mus-0004",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Qui a composé l’opéra Carmen ?",
+      "choix": [
+        "Georges Bizet",
+        "Giuseppe Verdi",
+        "Wolfgang Amadeus Mozart",
+        "Prosper Mérimée"
+      ],
+      "juste": 0,
+      "explication": "L’opéra est créé à Paris le 3 mars 1875. Mérimée est l’auteur de la nouvelle dont il est tiré.",
+      "source": "Encyclopædia Universalis, article « Carmen (G. Bizet) »"
+    },
+    {
+      "id": "cul-mus-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Dans quelle famille d’instruments range-t-on le saxophone ?",
+      "choix": [
+        "Les percussions",
+        "Les bois",
+        "Les cordes",
+        "Les cuivres"
+      ],
+      "juste": 1,
+      "explication": "Il est en métal, mais il fait partie des bois, comme la flûte traversière.",
+      "source": "Larousse, mémo « Les familles d’instruments »"
+    },
+    {
+      "id": "cul-mus-0006",
+      "type": "pastilles",
+      "niveau": "moyen",
+      "q": "Lesquels de ces instruments sont à cordes pincées ?",
+      "choix": [
+        "La harpe",
+        "Le clavecin",
+        "Le violon",
+        "La guitare",
+        "Le piano",
+        "Le hautbois"
+      ],
+      "justes": [
+        0,
+        1,
+        3
+      ],
+      "explication": "Les cordes du violon sont frottées et celles du piano sont frappées. Le hautbois est un instrument à vent.",
+      "source": "Larousse, mémo « Les familles d’instruments »"
+    },
+    {
+      "id": "cul-mus-0007",
+      "type": "qcm",
+      "niveau": "difficile",
+      "q": "Sur le poème de quel auteur Beethoven écrit-il le final de sa Neuvième Symphonie ?",
+      "choix": [
+        "William Shakespeare",
+        "Prosper Mérimée",
+        "Friedrich Schiller",
+        "Victor Hugo"
+      ],
+      "juste": 2,
+      "explication": "Le chœur chante l’Ode à la joie, de Schiller. L’œuvre est créée le 7 mai 1824.",
+      "source": "Larousse, encyclopédie en ligne, article « Ludwig van Beethoven »"
+    }
+  ]
+}

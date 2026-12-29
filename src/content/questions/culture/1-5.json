@@ -1,0 +1,195 @@
+{
+  "id": "culture-1-5",
+  "theme": "culture",
+  "etape": 1,
+  "lecon": 5,
+  "titre": "Épreuve du Curieux",
+  "intro": "Douze questions pour devenir Apprenti. Le paon fait la roue et attend.",
+  "epreuve": true,
+  "questions": [
+    {
+      "id": "cul-ep1-0001",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel est l’unique opéra de Beethoven ?",
+      "choix": [
+        "Fidelio",
+        "Don Giovanni",
+        "La Flûte enchantée",
+        "Carmen"
+      ],
+      "juste": 0,
+      "explication": "Beethoven en écrit trois versions, la dernière en 1814. Don Giovanni et La Flûte enchantée sont de Mozart.",
+      "source": "Larousse, encyclopédie en ligne, article « Ludwig van Beethoven » ; Larousse, encyclopédie en ligne, article « Wolfgang Amadeus Mozart »"
+    },
+    {
+      "id": "cul-ep1-0002",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "De quel instrument Vivaldi jouait-il en virtuose ?",
+      "choix": [
+        "Le violon",
+        "La trompette",
+        "Le piano",
+        "La harpe"
+      ],
+      "juste": 0,
+      "explication": "Violoniste et soliste, il a aussi dirigé la musique d’un hospice pour orphelines à Venise, la Pietà.",
+      "source": "Larousse, Dictionnaire de la musique, article « Antonio Vivaldi »"
+    },
+    {
+      "id": "cul-ep1-0003",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Dans quelle ville se passe l’histoire de Carmen ?",
+      "choix": [
+        "Venise",
+        "Vienne",
+        "Séville",
+        "Paris"
+      ],
+      "juste": 2,
+      "explication": "Don José, un soldat, y rencontre Carmen, ouvrière dans une manufacture de tabac.",
+      "source": "Encyclopædia Universalis, article « Carmen (G. Bizet) »"
+    },
+    {
+      "id": "cul-ep1-0004",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "À quelle famille d’instruments appartient le cor ?",
+      "choix": [
+        "Les bois",
+        "Les cuivres",
+        "Les cordes",
+        "Les percussions"
+      ],
+      "juste": 1,
+      "explication": "Comme la trompette, le cor est un cuivre.",
+      "source": "Larousse, mémo « Les familles d’instruments »"
+    },
+    {
+      "id": "cul-ep1-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Combien de symphonies Beethoven a-t-il composées ?",
+      "choix": [
+        "Quatre",
+        "Quarante et une",
+        "Vingt et une",
+        "Neuf"
+      ],
+      "juste": 3,
+      "explication": "Il les écrit entre 1800 et 1824. La troisième, l’Héroïque, était d’abord dédiée à Bonaparte.",
+      "source": "Larousse, encyclopédie en ligne, article « Ludwig van Beethoven »"
+    },
+    {
+      "id": "cul-ep1-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel empereur commence la construction du Colisée ?",
+      "choix": [
+        "Jules César",
+        "Vespasien",
+        "Auguste",
+        "Néron"
+      ],
+      "juste": 1,
+      "explication": "Vespasien lance le chantier en 72, à l’emplacement d’un lac artificiel de Néron. Son fils Titus l’inaugure en 80.",
+      "source": "Italia.it, office national du tourisme italien, page « Colisée »"
+    },
+    {
+      "id": "cul-ep1-0007",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Lequel de ces lieux de Barcelone est aussi une œuvre de Gaudí ?",
+      "choix": [
+        "Le musée Picasso",
+        "Le Camp Nou",
+        "La Rambla",
+        "La Casa Batlló"
+      ],
+      "juste": 3,
+      "explication": "On doit aussi à Gaudí la Casa Milà, la Casa Vicens et le parc Güell.",
+      "source": "Sagrada Família, site officiel, page « Antoni Gaudí »"
+    },
+    {
+      "id": "cul-ep1-0008",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "En quelle matière est surtout bâti le tombeau du Taj Mahal, vu de l’extérieur ?",
+      "choix": [
+        "Le marbre blanc",
+        "Le grès rouge",
+        "La brique nue",
+        "Le granit noir"
+      ],
+      "juste": 0,
+      "explication": "Le marbre recouvre une maçonnerie de briques. La mosquée voisine, elle, est en grès rouge.",
+      "source": "Unesco, Liste du patrimoine mondial, « Taj Mahal »"
+    },
+    {
+      "id": "cul-ep1-0009",
+      "type": "pastilles",
+      "niveau": "difficile",
+      "q": "Lesquels de ces opéras sont de Mozart ?",
+      "choix": [
+        "Fidelio",
+        "Carmen",
+        "Les Noces de Figaro",
+        "Don Giovanni",
+        "Così fan tutte"
+      ],
+      "justes": [
+        2,
+        3,
+        4
+      ],
+      "explication": "Ils datent de 1786, 1787 et 1790. Carmen est de Bizet et Fidelio de Beethoven.",
+      "source": "Larousse, encyclopédie en ligne, article « Wolfgang Amadeus Mozart » ; Larousse, encyclopédie en ligne, article « Ludwig van Beethoven » ; Encyclopædia Universalis, article « Carmen (G. Bizet) »"
+    },
+    {
+      "id": "cul-ep1-0010",
+      "type": "qcm",
+      "niveau": "difficile",
+      "q": "Quel élève de Mozart a terminé son Requiem ?",
+      "choix": [
+        "Antonio Salieri",
+        "Joseph Haydn",
+        "Franz Xaver Süssmayr",
+        "Léopold Mozart"
+      ],
+      "juste": 2,
+      "explication": "Mozart meurt en décembre 1791, avant d’avoir fini. Léopold était son père.",
+      "source": "Larousse, encyclopédie en ligne, article « Wolfgang Amadeus Mozart »"
+    },
+    {
+      "id": "cul-ep1-0011",
+      "type": "qcm",
+      "niveau": "difficile",
+      "q": "Quel président soutient le projet de la pyramide du Louvre ?",
+      "choix": [
+        "François Mitterrand",
+        "Georges Pompidou",
+        "Jacques Chirac",
+        "Charles de Gaulle"
+      ],
+      "juste": 0,
+      "explication": "Ieoh Ming Pei est désigné en juillet 1983, avec le soutien de François Mitterrand.",
+      "source": "Musée du Louvre, « Une pyramide pour symbole »"
+    },
+    {
+      "id": "cul-ep1-0012",
+      "type": "ordre",
+      "niveau": "difficile",
+      "q": "Remets ces monuments dans l’ordre, du plus ancien au plus récent.",
+      "elements": [
+        "Le Colisée",
+        "Le Taj Mahal",
+        "La tour Eiffel",
+        "La pyramide du Louvre"
+      ],
+      "explication": "Le Colisée ouvre en 80, le Taj Mahal est achevé au XVIIe siècle, la tour Eiffel en 1889 et la pyramide en 1989.",
+      "source": "Italia.it, office national du tourisme italien, page « Colisée » ; Unesco, Liste du patrimoine mondial, « Taj Mahal » ; Larousse, encyclopédie en ligne, article « tour Eiffel » ; Musée du Louvre, « Une pyramide pour symbole »"
+    }
+  ]
+}
