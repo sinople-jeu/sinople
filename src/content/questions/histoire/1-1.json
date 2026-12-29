@@ -1,0 +1,131 @@
+{
+  "id": "histoire-1-1",
+  "theme": "histoire",
+  "etape": 1,
+  "lecon": 1,
+  "titre": "Des Gaulois à Charlemagne",
+  "intro": "Le cerf gratte la mousse d’une vieille borne romaine. Tout commence bien avant les rois.",
+  "epreuve": false,
+  "questions": [
+    {
+      "id": "his-ori-0001",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quel chef gaulois se rend à Jules César après le siège d’Alésia ?",
+      "choix": [
+        "Syagrius",
+        "Clovis",
+        "Charles Martel",
+        "Vercingétorix"
+      ],
+      "juste": 3,
+      "explication": "Chef venu du pays arverne, l’actuelle Auvergne, Vercingétorix se livre en 52 avant J.-C. César l’exhibera à Rome lors de son triomphe, six ans plus tard.",
+      "source": "Larousse, encyclopédie en ligne, article « Vercingétorix »"
+    },
+    {
+      "id": "his-ori-0002",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Dans quelle ville Clovis est-il baptisé, selon la tradition ?",
+      "choix": [
+        "Orléans",
+        "Reims",
+        "Lyon",
+        "Paris"
+      ],
+      "juste": 1,
+      "explication": "C’est Remi, l’évêque de Reims, qui préside la cérémonie, un jour de Noël. L’année exacte reste discutée. Presque tous les rois capétiens se feront ensuite sacrer dans cette ville.",
+      "source": "Larousse, encyclopédie en ligne, article « Clovis »"
+    },
+    {
+      "id": "his-ori-0003",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quel empereur est couronné à Rome le jour de Noël de l’an 800 ?",
+      "choix": [
+        "Jules César",
+        "Clovis",
+        "Charlemagne",
+        "Napoléon Ier"
+      ],
+      "juste": 2,
+      "explication": "Le pape Léon III couronne Charlemagne à Saint-Pierre de Rome le 25 décembre 800.",
+      "source": "Larousse, encyclopédie en ligne, article « Charlemagne »"
+    },
+    {
+      "id": "his-ori-0004",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quel objet brisé est resté lié au nom de Clovis ?",
+      "choix": [
+        "Le vase de Soissons",
+        "La cloche de Reims",
+        "Le trône de Dagobert",
+        "L’épée de Roland"
+      ],
+      "juste": 0,
+      "explication": "L’histoire est racontée par Grégoire de Tours. Elle est sans doute légendaire, mais Clovis a bien gagné une bataille à Soissons, en 486.",
+      "source": "Larousse, encyclopédie en ligne, article « Clovis »"
+    },
+    {
+      "id": "his-ori-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Où Vercingétorix fait-il reculer César, la même année que sa défaite d’Alésia ?",
+      "choix": [
+        "À Vouillé",
+        "À Gergovie",
+        "À Marignan",
+        "À Bouvines"
+      ],
+      "juste": 1,
+      "explication": "En 52 avant J.-C., l’armée romaine doit lever le siège de Gergovie. Quelques mois plus tard, c’est Vercingétorix qui se retrouve enfermé dans Alésia.",
+      "source": "Larousse, encyclopédie en ligne, article « Vercingétorix »"
+    },
+    {
+      "id": "his-ori-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Qui commande les Francs à la bataille de Poitiers, en 732 ?",
+      "choix": [
+        "Charlemagne",
+        "Hugues Capet",
+        "Charles Martel",
+        "Pépin le Bref"
+      ],
+      "juste": 2,
+      "explication": "Charles Martel n’est pas roi mais maire du palais. Il bat les troupes d’Abd al-Rahman, le gouverneur de Cordoue.",
+      "source": "Encyclopædia Universalis, article « Poitiers (bataille de) »"
+    },
+    {
+      "id": "his-ori-0007",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quelle ville Charlemagne choisit-il comme résidence habituelle ?",
+      "choix": [
+        "Paris",
+        "Rome",
+        "Verdun",
+        "Aix-la-Chapelle"
+      ],
+      "juste": 3,
+      "explication": "Il y réside à partir de 794 et y meurt en 814. La ville est aujourd’hui en Allemagne.",
+      "source": "Larousse, encyclopédie en ligne, article « Charlemagne »"
+    },
+    {
+      "id": "his-ori-0008",
+      "type": "ordre",
+      "niveau": "difficile",
+      "q": "Remets ces moments dans l’ordre, du plus ancien au plus récent.",
+      "elements": [
+        "Le siège d’Alésia",
+        "Le baptême de Clovis",
+        "La bataille de Poitiers",
+        "Le couronnement de Charlemagne",
+        "Le traité de Verdun"
+      ],
+      "explication": "52 avant J.-C., autour de l’an 500, puis 732, 800 et 843. À Verdun, trois héritiers se partagent l’empire de Charlemagne.",
+      "source": "Larousse, encyclopédie en ligne, article « Charlemagne » ; Encyclopædia Universalis, article « Verdun (traité de) »"
+    }
+  ]
+}

@@ -1,0 +1,197 @@
+{
+  "id": "histoire-1-6",
+  "theme": "histoire",
+  "etape": 1,
+  "lecon": 6,
+  "titre": "Épreuve de l’Écolier",
+  "intro": "Douze questions pour devenir Copiste. Le cerf te tend sa plume.",
+  "epreuve": true,
+  "questions": [
+    {
+      "id": "his-ep1-0001",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "À quel peuple appartient Vercingétorix ?",
+      "choix": [
+        "Les Burgondes",
+        "Les Wisigoths",
+        "Les Arvernes",
+        "Les Francs"
+      ],
+      "juste": 2,
+      "explication": "Les Arvernes vivaient dans le Massif central. Leur territoire correspond à l’Auvergne.",
+      "source": "Larousse, encyclopédie en ligne, article « Vercingétorix »"
+    },
+    {
+      "id": "his-ep1-0002",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quelle dynastie porte le nom de Mérovée, l’ancêtre de Clovis ?",
+      "choix": [
+        "Les Carolingiens",
+        "Les Bourbons",
+        "Les Capétiens",
+        "Les Mérovingiens"
+      ],
+      "juste": 3,
+      "explication": "Clovis est le plus connu des rois mérovingiens. Les Carolingiens, eux, sont la famille de Charlemagne.",
+      "source": "Larousse, encyclopédie en ligne, article « Clovis »"
+    },
+    {
+      "id": "his-ep1-0003",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Qui est le père de Charlemagne ?",
+      "choix": [
+        "Pépin le Bref",
+        "Hugues Capet",
+        "Charles Martel",
+        "Louis le Pieux"
+      ],
+      "juste": 0,
+      "explication": "Charles Martel est son grand-père, et Louis le Pieux son fils.",
+      "source": "Larousse, encyclopédie en ligne, article « Charlemagne »"
+    },
+    {
+      "id": "his-ep1-0004",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Dans quelle cathédrale les rois capétiens se font-ils presque tous sacrer ?",
+      "choix": [
+        "Reims",
+        "Chartres",
+        "Rouen",
+        "Notre-Dame de Paris"
+      ],
+      "juste": 0,
+      "explication": "Hugues Capet, le premier, reçoit la couronne à Noyon.",
+      "source": "Larousse, encyclopédie en ligne, article « Capétiens »"
+    },
+    {
+      "id": "his-ep1-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Dans quel village naît Jeanne d’Arc ?",
+      "choix": [
+        "Alésia",
+        "Domrémy",
+        "Chinon",
+        "Compiègne"
+      ],
+      "juste": 1,
+      "explication": "Née en 1412, elle rencontre Charles VII à Chinon, est capturée à Compiègne et meurt à Rouen en 1431.",
+      "source": "Larousse, encyclopédie en ligne, article « sainte Jeanne d’Arc »"
+    },
+    {
+      "id": "his-ep1-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quelle dynastie Henri IV fonde-t-il ?",
+      "choix": [
+        "Les Capétiens directs",
+        "Les Valois",
+        "Les Orléans",
+        "Les Bourbons"
+      ],
+      "juste": 3,
+      "explication": "Il succède en 1589 à Henri III, le dernier des Valois.",
+      "source": "Larousse, dictionnaire du collège, article « Henri IV » ; Larousse, encyclopédie en ligne, article « Valois »"
+    },
+    {
+      "id": "his-ep1-0007",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quelle marquise devient la favorite de Louis XV en 1745 ?",
+      "choix": [
+        "Madame de Maintenon",
+        "La marquise de Sévigné",
+        "La marquise de Pompadour",
+        "Joséphine de Beauharnais"
+      ],
+      "juste": 2,
+      "explication": "Louis XV, surnommé le Bien-Aimé, règne jusqu’en 1774.",
+      "source": "Larousse, dictionnaire du collège, article « Louis XV le Bien-Aimé »"
+    },
+    {
+      "id": "his-ep1-0008",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel grand recueil de lois doit-on à Napoléon ?",
+      "choix": [
+        "La Charte",
+        "L’édit de Nantes",
+        "Le Code civil",
+        "La loi salique"
+      ],
+      "juste": 2,
+      "explication": "Napoléon prend le pouvoir en novembre 1799 et devient empereur en décembre 1804.",
+      "source": "Larousse, dictionnaire du collège, article « Napoléon Ier »"
+    },
+    {
+      "id": "his-ep1-0009",
+      "type": "pastilles",
+      "niveau": "difficile",
+      "q": "Lesquels de ces rois sont des Valois ?",
+      "choix": [
+        "Philippe Auguste",
+        "Louis XVI",
+        "François Ier",
+        "Henri III",
+        "Charles VII",
+        "Louis XIV"
+      ],
+      "justes": [
+        2,
+        3,
+        4
+      ],
+      "explication": "Les Valois règnent de 1328 à 1589. Philippe Auguste est un Capétien direct, Louis XIV et Louis XVI sont des Bourbons.",
+      "source": "Larousse, encyclopédie en ligne, article « Valois » ; Larousse, encyclopédie en ligne, article « Capétiens »"
+    },
+    {
+      "id": "his-ep1-0010",
+      "type": "molette",
+      "niveau": "difficile",
+      "q": "Combien d’années Louis XIV reste-t-il roi de France ?",
+      "min": 30,
+      "max": 90,
+      "pas": 1,
+      "juste": 72,
+      "tolerance": 2,
+      "explication": "Roi de 1643 à 1715, il règne environ 72 ans.",
+      "source": "Larousse, dictionnaire du collège, article « Louis XIV le Grand, dit le Roi-Soleil »",
+      "unite": "ans"
+    },
+    {
+      "id": "his-ep1-0011",
+      "type": "qcm",
+      "niveau": "difficile",
+      "q": "Qui reçoit la Francie occidentale au traité de Verdun, en 843 ?",
+      "choix": [
+        "Lothaire",
+        "Charles le Chauve",
+        "Louis le Pieux",
+        "Louis le Germanique"
+      ],
+      "juste": 1,
+      "explication": "Lothaire garde le centre, qui deviendra la Lotharingie, et Louis le Germanique prend l’est.",
+      "source": "Encyclopædia Universalis, article « Verdun (traité de) »"
+    },
+    {
+      "id": "his-ep1-0012",
+      "type": "ordre",
+      "niveau": "difficile",
+      "q": "Remets ces rois dans l’ordre de leur règne.",
+      "elements": [
+        "Hugues Capet",
+        "Philippe Auguste",
+        "Saint Louis",
+        "François Ier",
+        "Henri IV",
+        "Louis XV"
+      ],
+      "explication": "Hugues Capet est élu en 987 et Louis XV meurt en 1774 : près de huit siècles les séparent.",
+      "source": "Larousse, encyclopédie en ligne, article « Capétiens » ; Larousse, encyclopédie en ligne, article « Valois » ; Larousse, dictionnaire du collège, article « Louis XV le Bien-Aimé »"
+    }
+  ]
+}

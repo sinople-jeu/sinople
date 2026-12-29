@@ -1,0 +1,131 @@
+{
+  "id": "histoire-1-5",
+  "theme": "histoire",
+  "etape": 1,
+  "lecon": 5,
+  "titre": "De la Bastille au dernier roi",
+  "intro": "Les cloches sonnent, les couronnes tombent. Le cerf note tout, et le renard écoute avec beaucoup d’attention.",
+  "epreuve": false,
+  "questions": [
+    {
+      "id": "his-rev-0001",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quel bâtiment les Parisiens prennent-ils le 14 juillet 1789 ?",
+      "choix": [
+        "Le Louvre",
+        "La Conciergerie",
+        "La Bastille",
+        "Le palais des Tuileries"
+      ],
+      "juste": 2,
+      "explication": "La forteresse ne gardait plus que sept prisonniers, mais elle était un symbole. Le 14 juillet devient fête nationale en 1880.",
+      "source": "Encyclopædia Universalis, article « Quatorze juillet 1789 »"
+    },
+    {
+      "id": "his-rev-0002",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quel roi est guillotiné le 21 janvier 1793 ?",
+      "choix": [
+        "Louis XVI",
+        "Charles X",
+        "Louis-Philippe Ier",
+        "Louis XV"
+      ],
+      "juste": 0,
+      "explication": "La royauté avait été abolie quatre mois plus tôt, le 21 septembre 1792.",
+      "source": "Larousse, dictionnaire du collège, article « Louis XVI »"
+    },
+    {
+      "id": "his-rev-0003",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "De quel pays vient Marie-Antoinette, l’épouse de Louis XVI ?",
+      "choix": [
+        "L’Espagne",
+        "L’Autriche",
+        "L’Italie",
+        "La Pologne"
+      ],
+      "juste": 1,
+      "explication": "Elle épouse le futur Louis XVI en 1770. Il devient roi quatre ans plus tard.",
+      "source": "Larousse, dictionnaire du collège, article « Louis XVI »"
+    },
+    {
+      "id": "his-rev-0004",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Sur quelle île Napoléon meurt-il en 1821 ?",
+      "choix": [
+        "La Sardaigne",
+        "Sainte-Hélène",
+        "L’île d’Elbe",
+        "La Corse"
+      ],
+      "juste": 1,
+      "explication": "Il s’était échappé de l’île d’Elbe en 1815. Après Waterloo, on l’envoie bien plus loin, à Sainte-Hélène.",
+      "source": "Larousse, dictionnaire du collège, article « Napoléon Ier »"
+    },
+    {
+      "id": "his-rev-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Dans quelle ville la fuite de Louis XVI s’arrête-t-elle, en juin 1791 ?",
+      "choix": [
+        "Varennes",
+        "Valmy",
+        "Verdun",
+        "Reims"
+      ],
+      "juste": 0,
+      "explication": "La fuite a lieu les 20 et 21 juin 1791. Un peu plus d’un an après, la royauté est abolie.",
+      "source": "Larousse, dictionnaire du collège, article « Louis XVI »"
+    },
+    {
+      "id": "his-rev-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel pape assiste au sacre de Napoléon à Paris, en décembre 1804 ?",
+      "choix": [
+        "Léon III",
+        "Boniface VIII",
+        "Pie VII",
+        "Clément V"
+      ],
+      "juste": 2,
+      "explication": "Mille ans plus tôt, c’était Léon III qui couronnait Charlemagne, mais à Rome.",
+      "source": "Larousse, dictionnaire du collège, article « Napoléon Ier » ; Larousse, encyclopédie en ligne, article « Charlemagne »"
+    },
+    {
+      "id": "his-rev-0007",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quelle défaite met fin au règne de Napoléon, le 18 juin 1815 ?",
+      "choix": [
+        "Azincourt",
+        "Pavie",
+        "Austerlitz",
+        "Waterloo"
+      ],
+      "juste": 3,
+      "explication": "Revenu au pouvoir en mars, il abdique pour de bon après Waterloo : ce sont les Cent-Jours. Austerlitz, en 1805, était une victoire.",
+      "source": "Larousse, dictionnaire du collège, article « Napoléon Ier »"
+    },
+    {
+      "id": "his-rev-0008",
+      "type": "qcm",
+      "niveau": "difficile",
+      "q": "Qui est le dernier roi à avoir régné en France ?",
+      "choix": [
+        "Charles X",
+        "Louis-Philippe Ier",
+        "Louis XVI",
+        "Louis XV"
+      ],
+      "juste": 1,
+      "explication": "Proclamé « roi des Français » en 1830, Louis-Philippe est renversé par la révolution de février 1848. La IIe République lui succède.",
+      "source": "Larousse, encyclopédie en ligne, article « monarchie de Juillet »"
+    }
+  ]
+}

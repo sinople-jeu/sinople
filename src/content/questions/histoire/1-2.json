@@ -1,0 +1,131 @@
+{
+  "id": "histoire-1-2",
+  "theme": "histoire",
+  "etape": 1,
+  "lecon": 2,
+  "titre": "Rois et chevaliers",
+  "intro": "Une corne sonne au loin. Le cerf connaît ce bruit : les rois du Moyen Âge aimaient trop la chasse.",
+  "epreuve": false,
+  "questions": [
+    {
+      "id": "his-moy-0001",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Qui est élu roi en 987 et donne son nom à la dynastie des Capétiens ?",
+      "choix": [
+        "Hugues Capet",
+        "Philippe Auguste",
+        "Charlemagne",
+        "Louis IX"
+      ],
+      "juste": 0,
+      "explication": "Il est élu à la mort de Louis V. Avec lui, la lignée directe des Capétiens compte quinze rois, jusqu’en 1328.",
+      "source": "Larousse, encyclopédie en ligne, article « Capétiens »"
+    },
+    {
+      "id": "his-moy-0002",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Sous quel nom le roi Louis IX est-il resté célèbre ?",
+      "choix": [
+        "Le Bien-Aimé",
+        "Louis le Gros",
+        "Le Roi-Soleil",
+        "Saint Louis"
+      ],
+      "juste": 3,
+      "explication": "Louis IX règne de 1226 à 1270. Louis le Gros, c’est Louis VI.",
+      "source": "Larousse, encyclopédie en ligne, article « Capétiens »"
+    },
+    {
+      "id": "his-moy-0003",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quelle ville Jeanne d’Arc aide-t-elle à délivrer des Anglais en 1429 ?",
+      "choix": [
+        "Orléans",
+        "Bordeaux",
+        "Calais",
+        "Rouen"
+      ],
+      "juste": 0,
+      "explication": "Les Anglais lèvent le siège le 8 mai. Deux mois plus tard, Charles VII est sacré à Reims.",
+      "source": "Larousse, encyclopédie en ligne, article « sainte Jeanne d’Arc »"
+    },
+    {
+      "id": "his-moy-0004",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quels royaumes s’affrontent pendant la guerre de Cent Ans ?",
+      "choix": [
+        "La France et l’Espagne",
+        "L’Angleterre et l’Écosse",
+        "La France et l’Angleterre",
+        "La France et l’Autriche"
+      ],
+      "juste": 2,
+      "explication": "Commencé en 1337, le conflit s’achève en 1453. Il a donc duré plus de cent ans.",
+      "source": "Larousse, dictionnaire du collège, article « Cent Ans (guerre de) »"
+    },
+    {
+      "id": "his-moy-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Pour quelle relique Saint Louis fait-il bâtir la Sainte-Chapelle, à Paris ?",
+      "choix": [
+        "Le Saint-Suaire",
+        "La couronne d’épines",
+        "Le manteau de saint Martin",
+        "Le Graal"
+      ],
+      "juste": 1,
+      "explication": "Les reliques lui ont coûté environ trois fois plus cher que la chapelle elle-même, consacrée en 1248.",
+      "source": "Herodote.net, « 26 avril 1248 : la Sainte-Chapelle »"
+    },
+    {
+      "id": "his-moy-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quelle bataille Philippe Auguste gagne-t-il en 1214 contre une coalition ?",
+      "choix": [
+        "Bouvines",
+        "Castillon",
+        "Crécy",
+        "Azincourt"
+      ],
+      "juste": 0,
+      "explication": "Le 27 juillet 1214, il bat l’empereur Otton IV et ses alliés. Les trois autres batailles appartiennent à la guerre de Cent Ans.",
+      "source": "Larousse, encyclopédie en ligne, article « Philippe II Auguste »"
+    },
+    {
+      "id": "his-moy-0007",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel ordre de moines-soldats Philippe le Bel fait-il arrêter en 1307 ?",
+      "choix": [
+        "Les Hospitaliers",
+        "Les Chartreux",
+        "Les Templiers",
+        "Les Franciscains"
+      ],
+      "juste": 2,
+      "explication": "L’affaire dure sept ans : les derniers Templiers sont brûlés en 1314.",
+      "source": "Larousse, dictionnaire du collège, article « Philippe IV le Bel »"
+    },
+    {
+      "id": "his-moy-0008",
+      "type": "qcm",
+      "niveau": "difficile",
+      "q": "Quelle est la seule ville que les Anglais gardent en France à la fin de la guerre de Cent Ans ?",
+      "choix": [
+        "Bordeaux",
+        "Calais",
+        "Bayonne",
+        "Rouen"
+      ],
+      "juste": 1,
+      "explication": "Après la bataille de Castillon, en 1453, les Anglais ne tiennent plus que Calais.",
+      "source": "Larousse, dictionnaire du collège, article « Cent Ans (guerre de) »"
+    }
+  ]
+}

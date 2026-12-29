@@ -1,0 +1,116 @@
+{
+  "id": "histoire-1-4",
+  "theme": "histoire",
+  "etape": 1,
+  "lecon": 4,
+  "titre": "Au temps du Roi-Soleil",
+  "intro": "Des carrosses filent vers Versailles. Le cerf baisse la tête : ici, tout le monde salue le roi.",
+  "epreuve": false,
+  "questions": [
+    {
+      "id": "his-sol-0001",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quel roi est surnommé le Roi-Soleil ?",
+      "choix": [
+        "Louis XIII",
+        "Louis XIV",
+        "Louis XV",
+        "Louis XVI"
+      ],
+      "juste": 1,
+      "explication": "Louis XIV devient roi à cinq ans, en 1643, et le reste jusqu’en 1715.",
+      "source": "Larousse, dictionnaire du collège, article « Louis XIV le Grand, dit le Roi-Soleil »"
+    },
+    {
+      "id": "his-sol-0002",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Où Louis XIV installe-t-il la cour et le gouvernement en 1682 ?",
+      "choix": [
+        "Au Louvre",
+        "À Fontainebleau",
+        "À Chambord",
+        "À Versailles"
+      ],
+      "juste": 3,
+      "explication": "Versailles devient le siège du gouvernement le 6 mai 1682 et le reste jusqu’en 1789.",
+      "source": "Château de Versailles, page « Versailles, capital of the kingdom, 1682 »"
+    },
+    {
+      "id": "his-sol-0003",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quelle salle de Versailles compte 357 miroirs ?",
+      "choix": [
+        "La chapelle royale",
+        "L’opéra royal",
+        "La salle du Jeu de paume",
+        "La galerie des Glaces"
+      ],
+      "juste": 3,
+      "explication": "Elle mesure 73 mètres de long. En 1745, lors d’un bal, Louis XV y paraît déguisé en if.",
+      "source": "France.fr, « 5 clés pour comprendre le château de Versailles »"
+    },
+    {
+      "id": "his-sol-0004",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel cardinal gouverne pendant la jeunesse de Louis XIV ?",
+      "choix": [
+        "Mazarin",
+        "Richelieu",
+        "Fleury",
+        "Dubois"
+      ],
+      "juste": 0,
+      "explication": "Mazarin meurt en 1661. Il a traversé avec le jeune roi les révoltes de la Fronde, de 1648 à 1653.",
+      "source": "Larousse, dictionnaire du collège, article « Louis XIV le Grand, dit le Roi-Soleil »"
+    },
+    {
+      "id": "his-sol-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel bâtisseur couvre le royaume de places fortes pour Louis XIV ?",
+      "choix": [
+        "Le Nôtre",
+        "Molière",
+        "Vauban",
+        "Colbert"
+      ],
+      "juste": 2,
+      "explication": "À Vauban les places fortes, à Le Nôtre les jardins de Versailles.",
+      "source": "Larousse, dictionnaire du collège, article « Louis XIV le Grand, dit le Roi-Soleil » ; France.fr, « 5 clés pour comprendre le château de Versailles »"
+    },
+    {
+      "id": "his-sol-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel lien unit Louis XV à Louis XIV ?",
+      "choix": [
+        "C’est son fils",
+        "C’est son arrière-petit-fils",
+        "C’est son neveu",
+        "C’est son frère"
+      ],
+      "juste": 1,
+      "explication": "Louis XV devient roi enfant, en 1715. Philippe d’Orléans gouverne à sa place : c’est la Régence, jusqu’en 1723.",
+      "source": "Larousse, dictionnaire du collège, article « Louis XV le Bien-Aimé »"
+    },
+    {
+      "id": "his-sol-0007",
+      "type": "qcm",
+      "niveau": "difficile",
+      "q": "Que fait Louis XIV en 1685 ?",
+      "choix": [
+        "Il achète la Corse",
+        "Il vend la Louisiane",
+        "Il convoque les états généraux",
+        "Il révoque l’édit de Nantes"
+      ],
+      "juste": 3,
+      "explication": "L’édit avait été signé par son grand-père, Henri IV. La Corse sera achetée par Louis XV, en 1768.",
+      "source": "Larousse, dictionnaire du collège, article « Louis XIV le Grand, dit le Roi-Soleil » ; Larousse, dictionnaire du collège, article « Louis XV le Bien-Aimé »"
+    }
+  ]
+}

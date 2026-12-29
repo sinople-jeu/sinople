@@ -1,0 +1,116 @@
+{
+  "id": "culture-1-4",
+  "theme": "culture",
+  "etape": 1,
+  "lecon": 4,
+  "titre": "Pierres, fer et verre",
+  "intro": "Le paon survole les toits du monde. Vus d’en haut, les monuments ont beaucoup de choses à raconter.",
+  "epreuve": false,
+  "questions": [
+    {
+      "id": "cul-mon-0001",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Pour quel événement la tour Eiffel est-elle construite ?",
+      "choix": [
+        "L’Exposition universelle de 1889",
+        "La fin de la Première Guerre mondiale",
+        "Les Jeux olympiques de 1900",
+        "Le sacre de Napoléon"
+      ],
+      "juste": 0,
+      "explication": "Son montage prend 21 mois et se termine le 31 mars 1889.",
+      "source": "Larousse, encyclopédie en ligne, article « tour Eiffel »"
+    },
+    {
+      "id": "cul-mon-0002",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Dans quelle ville peut-on visiter la Sagrada Família ?",
+      "choix": [
+        "Rome",
+        "Lisbonne",
+        "Barcelone",
+        "Madrid"
+      ],
+      "juste": 2,
+      "explication": "Antoni Gaudí reprend le projet en 1883, à 31 ans, et lui consacre entièrement ses douze dernières années.",
+      "source": "Sagrada Família, site officiel, page « Antoni Gaudí »"
+    },
+    {
+      "id": "cul-mon-0003",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Dans quel pays se trouve le Taj Mahal ?",
+      "choix": [
+        "La Turquie",
+        "L’Inde",
+        "L’Iran",
+        "Le Pakistan"
+      ],
+      "juste": 1,
+      "explication": "Il se dresse à Agra, au bord de la rivière Yamuna, au milieu d’un jardin d’environ 17 hectares.",
+      "source": "Unesco, Liste du patrimoine mondial, « Taj Mahal »"
+    },
+    {
+      "id": "cul-mon-0004",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "À quoi servait surtout le Colisée, à Rome ?",
+      "choix": [
+        "À des réunions du Sénat",
+        "À des bains publics",
+        "À des courses de chars",
+        "À des combats de gladiateurs"
+      ],
+      "juste": 3,
+      "explication": "L’empereur Titus l’inaugure en 80 avec cent jours de jeux. Environ 60 000 spectateurs pouvaient y prendre place.",
+      "source": "Italia.it, office national du tourisme italien, page « Colisée »"
+    },
+    {
+      "id": "cul-mon-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Qu’est-ce que le Taj Mahal ?",
+      "choix": [
+        "Une université",
+        "Une forteresse",
+        "Un palais",
+        "Un tombeau"
+      ],
+      "juste": 3,
+      "explication": "L’empereur Shah Jahan le fait construire en mémoire de son épouse, Mumtaz Mahal. Il y a lui-même son cénotaphe.",
+      "source": "Unesco, Liste du patrimoine mondial, « Taj Mahal »"
+    },
+    {
+      "id": "cul-mon-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel architecte a dessiné la pyramide du Louvre ?",
+      "choix": [
+        "Le Corbusier",
+        "Jean Nouvel",
+        "Ieoh Ming Pei",
+        "Gustave Eiffel"
+      ],
+      "juste": 2,
+      "explication": "Inaugurée le 29 mars 1989, la pyramide avait été traitée de « chantier pharaonique » par ses adversaires.",
+      "source": "Musée du Louvre, « Une pyramide pour symbole »"
+    },
+    {
+      "id": "cul-mon-0007",
+      "type": "qcm",
+      "niveau": "difficile",
+      "q": "D’où vient le nom du Colisée ?",
+      "choix": [
+        "De la taille de ses pierres",
+        "D’une statue géante de Néron",
+        "Du nom de son architecte",
+        "D’une colline de Rome"
+      ],
+      "juste": 1,
+      "explication": "On l’appelait d’abord l’amphithéâtre Flavien. Son nom actuel vient du « Colosse de Néron », une statue aujourd’hui détruite.",
+      "source": "Italia.it, office national du tourisme italien, page « Colisée »"
+    }
+  ]
+}

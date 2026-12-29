@@ -1,0 +1,129 @@
+{
+  "id": "histoire-1-3",
+  "theme": "histoire",
+  "etape": 1,
+  "lecon": 3,
+  "titre": "De la Renaissance à Henri IV",
+  "intro": "Un palais blanc sort de terre au milieu des bois. Le cerf compte les cheminées et préfère s’éloigner.",
+  "epreuve": false,
+  "questions": [
+    {
+      "id": "his-ren-0001",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quel roi gagne la bataille de Marignan en 1515 ?",
+      "choix": [
+        "Louis XI",
+        "Charles VII",
+        "Henri IV",
+        "François Ier"
+      ],
+      "juste": 3,
+      "explication": "À peine monté sur le trône, François Ier bat les Suisses en Italie le 13 septembre 1515. Bayard l’y arme chevalier.",
+      "source": "Larousse, encyclopédie en ligne, article « François Ier »"
+    },
+    {
+      "id": "his-ren-0002",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quel château François Ier lance-t-il en 1519, en pleine forêt ?",
+      "choix": [
+        "Vaux-le-Vicomte",
+        "Chambord",
+        "Versailles",
+        "Le Louvre"
+      ],
+      "juste": 1,
+      "explication": "François Ier n’y a passé que 42 jours en tout. Son escalier a deux volées qui ne se rencontrent jamais.",
+      "source": "Herodote.net, « Chambord, joyau de la Renaissance »"
+    },
+    {
+      "id": "his-ren-0003",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quel roi signe l’édit de Nantes en 1598 ?",
+      "choix": [
+        "Henri IV",
+        "Louis XIII",
+        "Henri III",
+        "François Ier"
+      ],
+      "juste": 0,
+      "explication": "Il le signe le 13 avril 1598, cinq ans après avoir abjuré le protestantisme. Louis XIV révoquera l’édit en 1685.",
+      "source": "Larousse, dictionnaire du collège, article « Henri IV »"
+    },
+    {
+      "id": "his-ren-0004",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quel grand artiste italien rejoint la cour de François Ier ?",
+      "choix": [
+        "Michel-Ange",
+        "Sandro Botticelli",
+        "Léonard de Vinci",
+        "Raphaël"
+      ],
+      "juste": 2,
+      "explication": "Léonard est à la cour de France dès 1516 et meurt en 1519, l’année où commence le chantier de Chambord.",
+      "source": "Larousse, encyclopédie en ligne, article « François Ier »"
+    },
+    {
+      "id": "his-ren-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Qui assassine Henri IV en mai 1610 ?",
+      "choix": [
+        "Cartouche",
+        "Damiens",
+        "Jacques Clément",
+        "Ravaillac"
+      ],
+      "juste": 3,
+      "explication": "Jacques Clément, lui, avait assassiné Henri III en 1589.",
+      "source": "Larousse, dictionnaire du collège, article « Henri IV » ; Larousse, encyclopédie en ligne, article « Valois »"
+    },
+    {
+      "id": "his-ren-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quelle reine née à Florence voit trois de ses fils devenir rois de France ?",
+      "choix": [
+        "Catherine de Médicis",
+        "Blanche de Castille",
+        "Anne d’Autriche",
+        "Marie de Médicis"
+      ],
+      "juste": 0,
+      "explication": "Ses fils François II, Charles IX et Henri III sont les trois derniers rois Valois. Marie de Médicis, elle, a épousé Henri IV.",
+      "source": "Larousse, dictionnaire du collège, article « Catherine de Médicis »"
+    },
+    {
+      "id": "his-ren-0007",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "En 1539, l’ordonnance de Villers-Cotterêts impose le français dans les actes officiels. Quelle langue remplace-t-il ?",
+      "choix": [
+        "L’italien",
+        "Le grec",
+        "Le latin",
+        "L’occitan"
+      ],
+      "juste": 2,
+      "explication": "Elle organise aussi la tenue des registres de baptême.",
+      "source": "Larousse, encyclopédie en ligne, article « François Ier »"
+    },
+    {
+      "id": "his-ren-0008",
+      "type": "molette",
+      "niveau": "difficile",
+      "q": "En quelle année a lieu le massacre de la Saint-Barthélemy ?",
+      "min": 1550,
+      "max": 1600,
+      "pas": 1,
+      "juste": 1572,
+      "tolerance": 2,
+      "explication": "Le massacre a lieu le 24 août 1572, sous le règne de Charles IX, fils de Catherine de Médicis.",
+      "source": "Larousse, dictionnaire du collège, article « Catherine de Médicis » ; Larousse, encyclopédie en ligne, article « Valois »"
+    }
+  ]
+}
