@@ -3,11 +3,14 @@ import Base from '../layouts/Base.astro';
 import Scene from '../components/Scene.astro';
 import themes from '../data/themes.json';
 import { getCollection } from 'astro:content';
+import { regles } from '../lib/jeu/regles';
 
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
 type Theme = (typeof themes)[number] & { pret?: boolean; lien?: string };
 // Nombre de leçons écrites par thème : un thème qui en a se joue en entier, sinon c'est l'essai de 3 questions.
 const lecons = await getCollection('questions');
+// Pour « Continuer » et l'avancement de chaque thème, calculés dans le navigateur.
+const reperes = lecons.map(({ data: { id, theme, etape, lecon, epreuve, titre } }) => ({ id, theme, etape, lecon, epreuve, titre }));
 const nbLecons = (id: string) => lecons.filter((l) => l.data.theme === id).length;
 // les vrais quiz avant l'essai de géographie
 const prets = (themes as Theme[]).filter((t) => t.pret).sort((a, b) => nbLecons(b.id) - nbLecons(a.id));
@@ -31,9 +34,18 @@ const voie = (c: string) => `Voie ${/^[AEÉIOU]/.test(c) ? "de l'" : 'du '}${c.t
           <span id="jours">0</span><span id="gels" class="gels"></span>
         </p>
         <p class="points"><span id="points">0</span> <span class="unite">pts</span></p>
+        <p class="vies" id="vies" role="img" aria-label="5 bûches sur 5">
+          {Array.from({ length: regles.vies.max }, () => (
+            <svg class="buche" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+              <path class="flammeche" d="M12 2c2 3 4 4.5 4 7.5A4 4 0 0 1 8 9.5C8 7.5 10 6 12 2z" /><rect class="bois" x="2" y="13" width="20" height="8" rx="4" /><circle class="cerne" cx="18" cy="17" r="2.2" />
+            </svg>
+          ))}
+        </p>
+        <p class="attente" id="attente" hidden></p>
       </div>
     </header>
-    <p class="actions">
+    <p class="actions" data-lecons={JSON.stringify(reperes)} data-base={base}>
+      <a class="bouton continuer" id="continuer" hidden></a>
       <a class="bouton duel" id="duel" href={`${base}/duel`} hidden>Défier le roi</a>
       <a class="reviser" id="reviser" href={`${base}/revision`} hidden></a>
     </p>
@@ -43,7 +55,7 @@ const voie = (c: string) => `Voie ${/^[AEÉIOU]/.test(c) ? "de l'" : 'du '}${c.t
     <ul class="grille">
       {prets.map((t) => (
         <li class="large">
-          <a class="theme pret" href={`${base}/theme/${t.id}`}>
+          <a class="theme pret" href={`${base}/theme/${t.id}`} data-theme={t.id} data-grades={JSON.stringify(t.grades)}>
             <span class="nom">{t.nom}</span>
             <span class="matieres">{t.matieres}</span>
             <span class="carriere">{voie(t.carriere)}</span>
@@ -75,7 +87,9 @@ const voie = (c: string) => `Voie ${/^[AEÉIOU]/.test(c) ? "de l'" : 'du '}${c.t
   import { contenuCourant } from '../lib/contenu/navigateur';
   // Les compteurs : série, points, grade et récit, lus sur l'appareil.
 
-  import { lireEtat, stockageNavigateur } from '../lib/stockage/local';
+  import { idEnCours, lireEtat, stockageNavigateur } from '../lib/stockage/local';
+  import { avancement, prochaineLecon, type LeconConnue } from '../lib/jeu/prochaine';
+  import { prochaineVieDans, viesActuelles } from '../lib/jeu/vies';
   // En attendant les comptes : points et conjurés lus sur l'appareil.
   import themesSite from '../data/themes.json';
   import { serieDuJour, jourParis } from '../lib/jeu/serie';
@@ -98,6 +112,33 @@ const voie = (c: string) => `Voie ${/^[AEÉIOU]/.test(c) ? "de l'" : 'du '}${c.t
     const lien = document.getElementById('reviser')!;
     lien.textContent = `${aRevoir} question${aRevoir > 1 ? 's' : ''} à réviser`;
     lien.hidden = false;
+  }
+  // Les bûches restantes : c'est elles qui disent si l'on peut jouer.
+  const { vies } = viesActuelles(etat.profil.vies, maintenant);
+  const buches = document.querySelectorAll('#vies .buche');
+  buches.forEach((b, i) => b.classList.toggle('brulee', i >= vies));
+  document.getElementById('vies')!.setAttribute('aria-label', `${vies} bûche${vies > 1 ? 's' : ''} sur ${buches.length}`);
+  if (vies < buches.length) {
+    const attente = document.getElementById('attente')!;
+    attente.textContent = `+1 dans ${Math.ceil(prochaineVieDans(etat.profil.vies, maintenant) / 60_000)} min`;
+    attente.hidden = false;
+  }
+  // « Continuer » : la leçon commencée, sinon la suivante du dernier thème joué.
+  const actions = document.querySelector<HTMLElement>('.actions')!;
+  const reperes = JSON.parse(actions.dataset.lecons!) as (LeconConnue & { titre: string })[];
+  const suite = reperes.find((l) => l.id === prochaineLecon(etat, reperes, idEnCours(stockageNavigateur(), maintenant)));
+  if (suite) {
+    const bouton = document.getElementById('continuer') as HTMLAnchorElement;
+    bouton.textContent = `Continuer\u202f: ${suite.titre}`;
+    bouton.href = `${actions.dataset.base}/quiz/${suite.theme}/${suite.etape}-${suite.lecon}`;
+    bouton.hidden = false;
+  }
+  // Un thème commencé affiche où l'on en est, au lieu du nombre de leçons.
+  for (const carte of document.querySelectorAll<HTMLElement>('.theme[data-theme]')) {
+    const { faites, total } = avancement(etat, reperes, carte.dataset.theme!);
+    if (!faites) continue;
+    const grade = (JSON.parse(carte.dataset.grades!) as string[])[(etat.grades[carte.dataset.theme!] ?? 1) - 1];
+    carte.querySelector('.jouer')!.textContent = `${grade}\u2002·\u2002${faites} leçon${faites > 1 ? 's' : ''} sur ${total}`;
   }
   // Le grade affiché est celui du renard (culture générale), puis, après le sacre, son grade de roi.
   const vue = vueScene(etat, contenuCourant(), maintenant);
@@ -158,6 +199,17 @@ const voie = (c: string) => `Voie ${/^[AEÉIOU]/.test(c) ? "de l'" : 'du '}${c.t
   .gels { color: #9fd3f0; letter-spacing: 2px; font-size: .9rem; }
   .points { font: 700 1.3rem/1 var(--police-texte); font-variant-numeric: tabular-nums; color: var(--or); }
   .unite { font-size: .85rem; font-weight: 500; }
+  .vies { display: inline-flex; gap: 1px; }
+  .buche .bois { fill: #8a5a35; }
+  .buche .cerne { fill: #c9955f; }
+  .buche .flammeche { fill: var(--goupil); }
+  .buche.brulee .bois { fill: #55506a; }
+  .buche.brulee .cerne { fill: #6f6a86; }
+  .buche.brulee .flammeche { fill: none; }
+  .attente { color: var(--brume); font-size: .85rem; font-variant-numeric: tabular-nums; }
+  .attente[hidden] { display: none; }
+  .bouton.continuer { flex: 1 1 100%; }
+  @media (min-width: 768px) { .bouton.continuer { flex: 0 1 auto; width: auto; } }
   .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin: -8px 0 24px; }
   .actions[hidden], .actions [hidden] { display: none; }
   .reviser { color: var(--or); }

@@ -3,7 +3,7 @@
 // quand elle change, on ajoute une étape à `migrer` au lieu de perdre la progression des joueurs.
 import { viesDeDepart, viesApresRevision, type EtatVies } from '../jeu/vies';
 import { serieDeDepart, apresLecon, jourParis, type EtatSerie } from '../jeu/serie';
-import { apresReponse, type Fiche } from '../jeu/revision';
+import { apresReponse, aReviser, type Fiche } from '../jeu/revision';
 import { gradeApresEpreuve, GRADE_DE_DEPART } from '../jeu/grades';
 import { regles } from '../jeu/regles';
 
@@ -117,7 +117,10 @@ export function terminerLecon(etat: Etat, fin: FinDeLecon, maintenant: number): 
   const jour = jourParis(maintenant);
   const avant = etat.leconsFaites[fin.leconId];
   const revision = { ...etat.revision };
+  const dues = new Set(aReviser(etat.revision, jour));
   for (const [id, juste] of Object.entries(fin.reponses)) {
+    // Bien répondre avant la date de rappel (leçon rejouée le même jour) ne prouve pas qu'on a retenu : la fiche attend son jour.
+    if (juste && revision[id] && !dues.has(id)) continue;
     const fiche = apresReponse(revision[id] ?? null, juste, jour);
     if (fiche) revision[id] = fiche;
     else delete revision[id];
@@ -171,6 +174,8 @@ export type LeconEnCours = {
   /** Réponses brutes déjà données et début de la leçon : le serveur recorrige toute la leçon à la fin. */
   brutes?: Record<string, unknown>;
   debut?: number;
+  /** Graine du mélange des questions et des choix : la leçon reprise garde le même ordre. */
+  graine?: number;
   /** Date de la dernière réponse, en millisecondes. */
   le: number;
 };
@@ -183,16 +188,24 @@ export function ecrireEnCours(stockage: Stockage | null, enCours: LeconEnCours):
   }
 }
 
+/** Id de la leçon commencée il y a moins de 24 h, sans vérifier ses questions (pour « Continuer » à l'accueil). */
+export function idEnCours(stockage: Stockage | null, maintenant = Date.now()): string | null {
+  const e = stockage && (lireJson(stockage, CLE_EN_COURS) as Partial<LeconEnCours> | null);
+  return e && typeof e.leconId === 'string' && typeof e.le === 'number' && maintenant - e.le <= DUREE_EN_COURS_MS ? e.leconId : null;
+}
+
 /** La leçon en cours si c'est bien celle-ci, récente, et que ses questions n'ont pas changé ; sinon null. */
-export function lireEnCours(stockage: Stockage | null, leconId: string, idsQuestions: string[], maintenant = Date.now()): LeconEnCours | null {
+export function lireEnCours(stockage: Stockage | null, leconId: string, questions: string[] | ((graine: number | null) => string[]), maintenant = Date.now()): LeconEnCours | null {
   if (!stockage) return null;
   const e = lireJson(stockage, CLE_EN_COURS) as Partial<LeconEnCours> | null;
   if (!e || e.leconId !== leconId || typeof e.suivante !== 'number' || typeof e.le !== 'number') return null;
+  const graine = typeof e.graine === 'number' ? e.graine : null;
+  const idsQuestions = typeof questions === 'function' ? questions(graine) : questions;
   if (maintenant - e.le > DUREE_EN_COURS_MS || e.suivante <= 0 || e.suivante >= idsQuestions.length) return null;
   const reponses = e.reponses ?? {};
   const dejaJouees = idsQuestions.slice(0, e.suivante);
   if (Object.keys(reponses).length !== dejaJouees.length || !dejaJouees.every((id) => id in reponses)) return null;
-  return { leconId, suivante: e.suivante, reponses, points: e.points ?? {}, ...(e.brutes ? { brutes: e.brutes } : {}), ...(e.debut ? { debut: e.debut } : {}), le: e.le };
+  return { leconId, suivante: e.suivante, reponses, points: e.points ?? {}, ...(e.brutes ? { brutes: e.brutes } : {}), ...(e.debut ? { debut: e.debut } : {}), ...(graine !== null ? { graine } : {}), le: e.le };
 }
 
 export function effacerEnCours(stockage: Stockage | null): void {

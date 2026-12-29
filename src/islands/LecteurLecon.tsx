@@ -11,6 +11,7 @@ import { aReviser } from '../lib/jeu/revision';
 import { jourParis } from '../lib/jeu/serie';
 import { pointsQcm, pointsSaisie, type Bilan } from '../lib/jeu/points';
 import { estAcceptee, trouverExacte, trouverReponse, saisieJuste } from '../lib/jeu/reponses';
+import { nouvelleGraine, ordreChoix, ordreQuestions } from '../lib/jeu/melange';
 import { enregistrerFin, enregistrerRevision } from '../scripts/fin-de-lecon';
 import type { ReponseBrute } from '../lib/jeu/correction';
 import { estimationJuste, pointsEstimation, pastillesJustes, pointsPastilles, ordreJuste } from '../lib/jeu/formats';
@@ -111,8 +112,13 @@ function formatDuree(ms: number) {
   return min >= 60 ? `${Math.floor(min / 60)} h ${String(min % 60).padStart(2, '0')}` : `${min} min`;
 }
 
-export default function LecteurLecon({ base, nomTheme, lecon, questions, chemin, animal, grades, revision = false, retourChemin }: Props) {
+export default function LecteurLecon({ base, nomTheme, lecon, questions: questionsEcrites, chemin, animal, grades, revision = false, retourChemin }: Props) {
   const retour = revision ? `${base}/` : (retourChemin ?? `${base}/theme/${lecon.theme}`);
+  // Le mélange se tire dans le navigateur (la page, elle, est construite à l'avance) : rien ne s'affiche avant.
+  const [graine, setGraine] = useState<number | null>(null);
+  const [pret, setPret] = useState(false);
+  // En révision, l'ordre reste celui des questions les plus en retard ; seuls les choix se mélangent.
+  const questions = useMemo(() => (revision ? questionsEcrites : ordreQuestions(questionsEcrites, graine)), [questionsEcrites, graine, revision]);
   const [vies, setVies] = useState(MAX);
   const [ecran, setEcran] = useState<Ecran>('question');
   const [i, setI] = useState(0);
@@ -163,10 +169,13 @@ export default function LecteurLecon({ base, nomTheme, lecon, questions, chemin,
       setAttente(prochaineVieDans(etat.profil.vies, maintenant));
       setARevoir(aReviser(etat.revision, jourParis(maintenant)).length);
       setEcran('eteint');
+      setPret(true);
       return;
     }
     // Leçon interrompue (rechargement, retour, appli fermée) : on reprend à la question suivante.
-    const enCours = revision ? null : lireEnCours(stockageNavigateur(), lecon.id, questions.map((x) => x.id), maintenant);
+    const enCours = revision ? null : lireEnCours(stockageNavigateur(), lecon.id, (g) => ordreQuestions(questionsEcrites, g).map((x) => x.id), maintenant);
+    setGraine(enCours ? (enCours.graine ?? null) : nouvelleGraine());
+    setPret(true);
     if (enCours) {
       setI(enCours.suivante);
       setReponses(enCours.reponses);
@@ -184,18 +193,21 @@ export default function LecteurLecon({ base, nomTheme, lecon, questions, chemin,
     if (ecran !== 'question' || corrige || courante?.type !== 'qcm') return;
     const auClavier = (e: KeyboardEvent) => {
       const n = courante.choix.length;
+      // `k` est la place à l'écran, `affiches[k]` le numéro d'origine du choix.
+      const affiches = ordreChoix(courante.choix, courante.id, graine);
+      const place = affiches.indexOf(choisi);
       let k = -1;
       if (/^[1-9]$/.test(e.key)) k = Number(e.key) - 1;
-      else if (e.key === 'ArrowDown' || e.key === 'ArrowRight') k = (choisi + 1) % n;
-      else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') k = (Math.max(choisi, 0) - 1 + n) % n;
+      else if (e.key === 'ArrowDown' || e.key === 'ArrowRight') k = (place + 1) % n;
+      else if (e.key === 'ArrowUp' || e.key === 'ArrowLeft') k = (Math.max(place, 0) - 1 + n) % n;
       if (k < 0 || k >= n) return;
       e.preventDefault();
-      setChoisi(k);
+      setChoisi(affiches[k]);
       document.querySelectorAll<HTMLButtonElement>('.lecteur .reponse')[k]?.focus();
     };
     addEventListener('keydown', auClavier);
     return () => removeEventListener('keydown', auClavier);
-  }, [ecran, corrige, choisi, i]);
+  }, [ecran, corrige, choisi, i, graine]);
 
   const q = questions[i];
   const liste = q?.type === 'saisie' && q.reponses.length > 1;
@@ -215,10 +227,10 @@ export default function LecteurLecon({ base, nomTheme, lecon, questions, chemin,
   // Nouvelle question à taper : curseur dans le champ, chrono lancé pour une liste
   // (le champ est vidé dans continuer(), avant l'affichage, pour ne pas effacer une frappe rapide).
   useEffect(() => {
-    if (ecran !== 'question' || q?.type !== 'saisie') return;
+    if (!pret || ecran !== 'question' || q?.type !== 'saisie') return;
     setReste(q.reponses.length > 1 ? q.duree_s : null);
     champ.current?.focus();
-  }, [i, ecran]);
+  }, [i, ecran, pret]);
 
   useEffect(() => {
     if (!liste || corrige || ecran !== 'question' || reste === null) return;
@@ -304,7 +316,7 @@ export default function LecteurLecon({ base, nomTheme, lecon, questions, chemin,
     if (!juste) setNon((n) => n + 1);
     // La réponse est gardée tout de suite : quitter maintenant reprendra à la question suivante.
     if (!revision && i + 1 < questions.length) {
-      ecrireEnCours(stockageNavigateur(), { leconId: lecon.id, suivante: i + 1, reponses: nouvellesReponses, points: nouveauxPoints, brutes: brutes.current, debut: debut.current, le: Date.now() });
+      ecrireEnCours(stockageNavigateur(), { leconId: lecon.id, suivante: i + 1, reponses: nouvellesReponses, points: nouveauxPoints, brutes: brutes.current, debut: debut.current, ...(graine !== null ? { graine } : {}), le: Date.now() });
     }
     if (!juste && !revision) {
       // La bûche brûle tout de suite : quitter la leçon ne la rend pas.
@@ -454,7 +466,7 @@ export default function LecteurLecon({ base, nomTheme, lecon, questions, chemin,
   }
 
   return (
-    <div class="lecteur">
+    <div class="lecteur" style={pret ? undefined : { visibility: 'hidden' }}>
       <header class="haut">
         <a
           class="fermer icone-bouton"
@@ -492,8 +504,9 @@ export default function LecteurLecon({ base, nomTheme, lecon, questions, chemin,
           <Registre q={q} choisi={choisi} choisir={setChoisi} corrige={corrige} />
         ) : (
         <div class={`choix${q.choix_images ? ' en-images' : ''}`} role="radiogroup" aria-labelledby="question">
-          {q.choix.map((c, k) => (
+          {ordreChoix(q.choix, q.id, graine).map((k) => [q.choix[k], k] as const).map(([c, k]) => (
             <button
+              key={`${q.id}-${k}`}
               type="button"
               role="radio"
               aria-checked={choisi === k}
