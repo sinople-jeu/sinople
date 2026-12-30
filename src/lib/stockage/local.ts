@@ -24,6 +24,10 @@ export type Etat = {
   revision: Record<string, Fiche>;
   /** Après le duel gagné : le renard règne (date du sacre et points de savoir à ce moment-là). Absent avant. */
   regne?: { depuis: string; pointsAuSacre: number };
+  /** Missions du jour : le tirage et ce qui a été fait. Absent avant la première partie. */
+  missions?: import('../jeu/missions').SuiviDuJour;
+  /** Blasons gagnés : id et date (AAAA-MM-JJ). */
+  blasons?: Record<string, string>;
 };
 
 /** Le sous-ensemble de localStorage dont on a besoin (remplaçable dans les tests). */

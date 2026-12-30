@@ -1,0 +1,22 @@
+[
+  { "id": "premiere-lecon", "nom": "La première étincelle", "mesure": "lecons", "but": 1, "texte": "Réussir une leçon" },
+  { "id": "lecons-10", "nom": "Le fagot", "mesure": "lecons", "but": 10, "texte": "Réussir 10 leçons différentes" },
+  { "id": "lecons-50", "nom": "La grande flambée", "mesure": "lecons", "but": 50, "texte": "Réussir 50 leçons différentes" },
+  { "id": "conjures-3", "nom": "Le cercle", "mesure": "conjures", "but": 3, "texte": "Réunir 3 animaux au feu" },
+  { "id": "conjures-6", "nom": "La ligue", "mesure": "conjures", "but": 6, "texte": "Réunir 6 animaux au feu" },
+  { "id": "conjures-9", "nom": "Le grand complot", "mesure": "conjures", "but": 9, "texte": "Réunir les 9 animaux au feu" },
+  { "id": "serie-7", "nom": "La veillée", "mesure": "serie", "but": 7, "texte": "Jouer 7 jours d'affilée" },
+  { "id": "serie-30", "nom": "La lune entière", "mesure": "serie", "but": 30, "texte": "Jouer 30 jours d'affilée" },
+  { "id": "serie-100", "nom": "Le feu qui ne meurt pas", "mesure": "serie", "but": 100, "texte": "Jouer 100 jours d'affilée" },
+  { "id": "memoire-10", "nom": "La longue mémoire", "mesure": "memoire", "but": 10, "texte": "Retenir 10 questions d'abord ratées, jusqu'au dernier rappel" },
+  { "id": "carriere-generale", "nom": "Les armes du renard", "mesure": "grade", "theme": "generale", "but": 6, "texte": "Devenir Conjuré" },
+  { "id": "carriere-geographie", "nom": "Les armes du hibou", "mesure": "grade", "theme": "geographie", "but": 6, "texte": "Faire du hibou un Ambassadeur" },
+  { "id": "carriere-histoire", "nom": "Les armes du cerf", "mesure": "grade", "theme": "histoire", "but": 6, "texte": "Faire du cerf le Chroniqueur du roi" },
+  { "id": "carriere-culture", "nom": "Les armes du paon", "mesure": "grade", "theme": "culture", "but": 6, "texte": "Faire du paon un Mécène" },
+  { "id": "carriere-religion", "nom": "Les armes du bélier", "mesure": "grade", "theme": "religion", "but": 6, "texte": "Faire du bélier un Évêque" },
+  { "id": "carriere-politique", "nom": "Les armes de la pie", "mesure": "grade", "theme": "politique", "but": 6, "texte": "Faire de la pie un Ministre" },
+  { "id": "carriere-savoir-vivre", "nom": "Les armes du lapin", "mesure": "grade", "theme": "savoir-vivre", "but": 6, "texte": "Faire du lapin le Maître des cérémonies" },
+  { "id": "carriere-sport", "nom": "Les armes du sanglier", "mesure": "grade", "theme": "sport", "but": 6, "texte": "Faire du sanglier un Chevalier" },
+  { "id": "carriere-savoir-inutile", "nom": "Les armes de la grenouille", "mesure": "grade", "theme": "savoir-inutile", "but": 6, "texte": "Faire de la grenouille le Bouffon du roi" },
+  { "id": "sacre", "nom": "Les armes de Sinople", "mesure": "regne", "but": 1, "texte": "Prendre le trône du lion" }
+]

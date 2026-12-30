@@ -5,6 +5,8 @@ import { viesActuelles } from '../jeu/vies';
 import { VERSION, type Etat, type LeconFaite } from '../stockage/local';
 import type { EtatSerie } from '../jeu/serie';
 import type { Fiche } from '../jeu/revision';
+import { fusionnerSuivis } from '../jeu/missions';
+import { fusionnerBlasons } from '../jeu/blasons';
 
 const max = (a = 0, b = 0) => Math.max(a, b);
 const plusTard = (a: string | null | undefined, b: string | null | undefined) => ((a ?? '') >= (b ?? '') ? a : b) ?? null;
@@ -42,6 +44,8 @@ export function fusionnerEtats(a: Etat, b: Etat, maintenant: number): Etat {
   const grades: Record<string, number> = { ...a.grades };
   for (const [t, g] of Object.entries(b.grades)) grades[t] = max(grades[t], g);
   const regne = a.regne && b.regne ? (a.regne.depuis <= b.regne.depuis ? a.regne : b.regne) : a.regne ?? b.regne;
+  const missions = fusionnerSuivis(a.missions, b.missions);
+  const blasons = fusionnerBlasons(a.blasons, b.blasons);
   return {
     version: VERSION,
     profil: {
@@ -54,6 +58,8 @@ export function fusionnerEtats(a: Etat, b: Etat, maintenant: number): Etat {
     leconsFaites: fusionnerLecons(a.leconsFaites, b.leconsFaites),
     revision: fusionnerFiches(a.revision, b.revision),
     ...(regne ? { regne } : {}),
+    ...(missions ? { missions } : {}),
+    ...(blasons ? { blasons } : {}),
   };
 }
 

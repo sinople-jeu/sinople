@@ -20,7 +20,7 @@ export default function LeconDistante({ base }: { base: string }) {
           props: {
             base,
             nomTheme: t.nom,
-            lecon: { id: l.id, theme: l.theme, etape: l.etape, titre: l.titre, epreuve: l.epreuve },
+            lecon: { id: l.id, theme: l.theme, etape: l.etape, titre: l.titre, epreuve: l.epreuve, intro: lecon.intro },
             questions,
             chemin: m.lecons.filter((x) => x.theme === t.id),
             animal: `le ${(a?.nom ?? t.animal).toLowerCase()}`,
