@@ -106,6 +106,8 @@
 .gains dt { color: var(--encre-douce); }
 .gains dd { margin: 0; font-weight: 700; color: var(--sinople-fonce); }
 .gains .total { background: var(--sinople-clair); }
+.ecran-centre .replique { margin: 0; font: italic 1.1rem/1.4 var(--police-recit); text-wrap: balance; }
+.ecran-centre .replique.morale { white-space: pre-line; }
 .ecran-centre .promotion { margin: 0 0 4px; font: italic 1.3rem var(--police-recit); color: var(--sinople-fonce); }
 /* le total en vert foncé sur vert pâle (6,8:1) : l'or y était illisible (1,6:1) */
 .gains .total dd { color: var(--sinople-fonce); font-size: 1.2rem; }

@@ -78,6 +78,8 @@ const libelle: Record<string, string> = { faite: 'faite', suivante: 'à jouer', 
 
 <script>
   import { lireEtat, stockageNavigateur } from '../../lib/stockage/local';
+  import { repliqueAuFeu, typoRecit } from '../../lib/jeu/recit';
+  import { jourParis } from '../../lib/jeu/serie';
   import { construireChemin } from '../../lib/jeu/chemin';
   import themes from '../../data/themes.json';
 
@@ -87,6 +89,9 @@ const libelle: Record<string, string> = { faite: 'faite', suivante: 'à jouer', 
   const grade = etat.grades[theme] ?? 1;
   const noms = themes.find((t) => t.id === theme)!.grades;
   document.getElementById('grade')!.textContent = noms[grade - 1];
+  // Déjà assis au feu, l'animal parle : une réplique par jour.
+  const dit = etat.conjures.includes(theme) ? repliqueAuFeu(theme, jourParis(Date.now())) : null;
+  if (dit) racine.querySelector('.animal')!.textContent = typoRecit(`${racine.dataset.article} : « ${dit} »`);
 
   const libelle: Record<string, string> = { faite: 'faite', suivante: 'à jouer', ouverte: 'ouverte', verrouillee: 'verrouillée', reussie: 'réussie' };
   const chemin = construireChemin(JSON.parse(racine.dataset.chemin!), new Set(Object.keys(etat.leconsFaites)), grade);

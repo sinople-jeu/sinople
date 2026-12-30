@@ -80,6 +80,7 @@ const voie = (c: string) => `Voie ${/^[AEÉIOU]/.test(c) ? "de l'" : 'du '}${c.t
   import themesSite from '../data/themes.json';
   import { serieDuJour, jourParis } from '../lib/jeu/serie';
   import { aReviser } from '../lib/jeu/revision';
+  import { conjureDuJour, estNouveau, recit, repliqueAuFeu, typoRecit } from '../lib/jeu/recit';
   import { vueScene } from '../lib/scene/etat-scene';
     const etat = lireEtat(stockageNavigateur());
   const maintenant = Date.now();
@@ -109,6 +110,14 @@ const voie = (c: string) => `Voie ${/^[AEÉIOU]/.test(c) ? "de l'" : 'du '}${c.t
   const n = etat.conjures.length;
   if (n > 0) document.getElementById('recit')!.textContent =
     n === 1 ? 'un conjuré écoute le renard au coin du feu' : `${n} conjurés écoutent le renard au coin du feu`;
+  // Le nouveau joueur lit l'histoire ; ensuite, un conjuré prend la parole chaque jour.
+  if (estNouveau(etat)) document.getElementById('recit')!.textContent = typoRecit(recit.accueil.bienvenue);
+  const parleur = conjureDuJour(etat, jourParis(maintenant));
+  if (parleur) {
+    const animal = contenuCourant().animaux.find((a) => a.theme === parleur)?.nom.toLowerCase();
+    const nom = !animal ? 'Un conjuré' : (['pie', 'grenouille'].includes(animal) ? 'La ' : 'Le ') + animal;
+    document.getElementById('recit')!.textContent += typoRecit(`. ${nom} : « ${repliqueAuFeu(parleur, jourParis(maintenant))} »`);
+  }
   if (vue.duelOuvert && !vue.regne) document.getElementById('recit')!.textContent = 'le complot est prêt, le roi peut tomber';
   if (vue.regne || essaiRegne) document.getElementById('recit')!.textContent = 'le renard règne, ses conjurés autour du feu';
   document.querySelector('.actions')!.toggleAttribute('hidden', document.querySelectorAll('.actions > :not([hidden])').length === 0);

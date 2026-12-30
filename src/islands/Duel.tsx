@@ -4,6 +4,8 @@
 import { useEffect, useMemo, useState } from 'preact/hooks';
 import { lireEtat, ecrireEtat, stockageNavigateur, couronner } from '../lib/stockage/local';
 import { choisirQuestionsDuel, debutDuel, repondreDuel, duelFini, avanceeDuel, type QuestionDuel } from '../lib/jeu/duel';
+import { decernerBlasons } from '../lib/jeu/blasons';
+import { recit, typoRecit } from '../lib/jeu/recit';
 import { pointsQcm } from '../lib/jeu/points';
 import scene from '../data/scene.json';
 import { manifesteEmbarque } from '../lib/contenu/manifeste';
@@ -77,6 +79,7 @@ export default function Duel({ base, questions, nombre }: Props) {
     return (
       <section class="duel ecran-centre">
         <h1>Le roi est encore trop fort</h1>
+        <p>{recit.duel.ferme}</p>
         <p>Le duel s'ouvre quand les neuf animaux ont atteint leur sixième grade.</p>
         <a class="bouton" href={`${base}/`}>Retour au feu</a>
       </section>
@@ -106,7 +109,8 @@ export default function Duel({ base, questions, nombre }: Props) {
         // Le renard prend le trône. Les vies, grades et animaux ne bougent pas.
         const stockage = stockageNavigateur();
         const avant = lireEtat(stockage);
-        ecrireEtat(stockage, couronner({ ...avant, profil: { ...avant.profil, points: avant.profil.points + points } }, Date.now()));
+        const sacre = couronner({ ...avant, profil: { ...avant.profil, points: avant.profil.points + points } }, Date.now());
+        ecrireEtat(stockage, decernerBlasons(sacre, Date.now()).etat);
       }
       setFin(true);
     }
@@ -119,6 +123,7 @@ export default function Duel({ base, questions, nombre }: Props) {
         <div class="duel-texte">
           <h1 tabIndex={-1} ref={(h) => h?.focus()}>Le renard prend le trône !</h1>
           <p>Le lion ramasse sa canne à pêche et s'en va en bougonnant. Les conjurés lèvent leurs bannières.</p>
+          <p class="titre-roi morale">{typoRecit(recit.duel.morale)}</p>
           <p class="titre-roi">Te voilà <strong>Roi</strong>. Le règne commence.</p>
           {essai && <p class="essai">Mode essai : rien n'a été enregistré.</p>}
           <a class="bouton" href={`${base}/${essai ? '?essai=regne' : ''}`}>Retour au feu</a>
@@ -153,7 +158,7 @@ export default function Duel({ base, questions, nombre }: Props) {
             </div>
             {corrige && (
               <p class="explication">
-                {choisi !== q.juste && 'Le lion se redresse… La question reviendra. '}
+                {choisi !== q.juste && `${typoRecit(recit.duel.rugit[(rugit - 1) % recit.duel.rugit.length])} La question reviendra. `}
                 {typo(q.explication)}
               </p>
             )}

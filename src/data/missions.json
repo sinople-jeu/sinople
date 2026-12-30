@@ -1,0 +1,15 @@
+{
+  "par_jour": 3,
+  "catalogue": [
+    { "id": "justes-10", "groupe": "savoir", "mesure": "justes", "but": 10, "texte": "Donne 10 bonnes réponses" },
+    { "id": "justes-20", "groupe": "savoir", "mesure": "justes", "but": 20, "texte": "Donne 20 bonnes réponses" },
+    { "id": "justes-30", "groupe": "savoir", "mesure": "justes", "but": 30, "texte": "Donne 30 bonnes réponses" },
+    { "id": "lecon-1", "groupe": "chemin", "mesure": "reussies", "but": 1, "texte": "Réussis une leçon sans faute" },
+    { "id": "lecons-2", "groupe": "chemin", "mesure": "reussies", "but": 2, "texte": "Réussis 2 leçons sans faute" },
+    { "id": "themes-2", "groupe": "chemin", "mesure": "themes", "but": 2, "texte": "Fais parler deux animaux : joue dans 2 thèmes" },
+    { "id": "revision-3", "groupe": "memoire", "mesure": "revues", "but": 3, "texte": "Révise 3 questions ratées" },
+    { "id": "revision-5", "groupe": "memoire", "mesure": "revues", "but": 5, "texte": "Révise 5 questions ratées" },
+    { "id": "parties-2", "groupe": "assiduite", "mesure": "parties", "but": 2, "texte": "Joue 2 leçons, réussies ou non" },
+    { "id": "parties-3", "groupe": "assiduite", "mesure": "parties", "but": 3, "texte": "Joue 3 leçons, réussies ou non" }
+  ]
+}

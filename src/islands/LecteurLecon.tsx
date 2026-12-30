@@ -11,6 +11,7 @@ import { aReviser } from '../lib/jeu/revision';
 import { jourParis } from '../lib/jeu/serie';
 import { pointsQcm, pointsSaisie, type Bilan } from '../lib/jeu/points';
 import { estAcceptee, trouverExacte, trouverReponse, saisieJuste } from '../lib/jeu/reponses';
+import { repliqueDeFin, recit, typoRecit } from '../lib/jeu/recit';
 import { enregistrerFin, enregistrerRevision } from '../scripts/fin-de-lecon';
 import type { ReponseBrute } from '../lib/jeu/correction';
 import { estimationJuste, pointsEstimation, pastillesJustes, pointsPastilles, ordreJuste } from '../lib/jeu/formats';
@@ -25,7 +26,7 @@ export type QuestionJeu = QuestionQcm | QuestionSaisie | QuestionMolette | Quest
 type Props = {
   base: string;
   nomTheme: string;
-  lecon: { id: string; theme: string; etape: number; titre: string; epreuve: boolean };
+  lecon: { id: string; theme: string; etape: number; titre: string; epreuve: boolean; intro?: string };
   /** Pour la scène de passage de grade : « le bélier », et les noms des 6 grades du thème. */
   animal: string;
   grades: string[];
@@ -137,6 +138,8 @@ export default function LecteurLecon({ base, nomTheme, lecon, questions, chemin,
   const champ = useRef<HTMLInputElement>(null);
   const [bilan, setBilan] = useState<Bilan | null>(null);
   const [promu, setPromu] = useState(0);
+  // Ce que dit l'animal du thème à la fin de la leçon.
+  const [replique, setReplique] = useState<string | null>(null);
   const [rendue, setRendue] = useState(false);
   // Questions à réviser aujourd'hui, pour l'écran du feu éteint.
   const [aRevoir, setARevoir] = useState(0);
@@ -370,6 +373,7 @@ export default function LecteurLecon({ base, nomTheme, lecon, questions, chemin,
     const envoi = { lecon: lecon.id, brutes: brutes.current, duree_ms: Date.now() - debut.current };
     import('../lib/compte/score').then((m) => m.envoyerFinDeLecon(envoi)).catch(() => {});
     if (fin.gradeApres > fin.gradeAvant) setPromu(fin.gradeApres);
+    setReplique(repliqueDeFin(lecon.theme, { ...fin, reussie: fin.bilan.reussie }, jourParis(Date.now())));
     setEcran('fin');
   }
 
@@ -435,6 +439,7 @@ export default function LecteurLecon({ base, nomTheme, lecon, questions, chemin,
           {bilan.bonnes} bonne{bilan.bonnes > 1 ? 's' : ''} réponse{bilan.bonnes > 1 ? 's' : ''} sur {bilan.total}
           {!bilan.reussie && ` : il en faut ${seuil} % pour ${lecon.epreuve ? 'réussir l’épreuve' : 'valider la leçon'}.`}
         </p>
+        {replique && <p class="replique">{typoRecit(`${animal.charAt(0).toUpperCase() + animal.slice(1)} : « ${replique} »`)}</p>}
         <dl class="gains">
           <div><dt>Réponses</dt><dd>+{bilan.points}</dd></div>
           {bilan.bonusSansFaute > 0 && <div><dt>Sans faute</dt><dd>+{bilan.bonusSansFaute}</dd></div>}
@@ -444,6 +449,7 @@ export default function LecteurLecon({ base, nomTheme, lecon, questions, chemin,
         {promu > 0 ? (
           <>
             <p class="promotion">{animal.charAt(0).toUpperCase() + animal.slice(1)} devient <strong>{grades[promu - 1]}</strong> !</p>
+            {promu === regles.grades.max && recit.animaux[lecon.theme] && <p class="replique morale">{typoRecit(recit.animaux[lecon.theme].morale)}</p>}
             <a class="bouton" href={`${retour}?promu=${promu}`}>Voir la scène au feu</a>
           </>
         ) : (
@@ -520,6 +526,7 @@ export default function LecteurLecon({ base, nomTheme, lecon, questions, chemin,
         <p class="message" aria-live="polite">
           {corrige ? typo(ok ? 'Bravo, rusé goupil !' : messageRate(q, trouvees.length, cochees)) : reprise > 0 ? `On reprend où tu t’étais arrêté : question ${reprise} sur ${questions.length}.` : ''}
         </p>
+        {!corrige && i === 0 && !reprise && lecon.intro && <p class="explication">{typoRecit(lecon.intro)}</p>}
         {corrige && (
           <p class="explication">
             {typo(q.explication)} <span class="source">({typo(`Source : ${q.source}`)})</span>

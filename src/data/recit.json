@@ -1,0 +1,169 @@
+{
+  "accueil": {
+    "bienvenue": "Le lion dort au château. Toi, renard sans le sou, tu complotes au coin du feu. Gagne les bêtes à ta cause, une par une, et son trône tombera."
+  },
+  "duel": {
+    "ferme": "Le lion bâille derrière ses remparts. Tes conjurés ne sont pas encore prêts.",
+    "rugit": [
+      "Le lion se redresse : « Un renard, m'instruire, moi ? »",
+      "Le lion secoue sa crinière : « Mon trône te trouve bien léger. »",
+      "Le lion montre les dents : « On ne déloge pas un roi avec des à-peu-près. »"
+    ],
+    "morale": "Un roi qui n'écoute personne\nFinit par perdre sa couronne."
+  },
+  "animaux": {
+    "generale": {
+      "arrivee": "Une leçon d'apprise, un complot qui commence.",
+      "feu": [
+        "Je n'ai pas de griffes, mais j'ai de la mémoire.",
+        "Le roi a une armée. Moi, j'ai des questions.",
+        "Un repas volé nourrit un soir, une idée nourrit l'hiver."
+      ],
+      "rate": ["Même un renard tombe dans un piège. Une fois.", "Je recule, c'est pour mieux sauter."],
+      "grades": [
+        "Fini de mendier. Désormais, je pose les pièges.",
+        "Mon sac est plein de choses à savoir, et tout le monde m'ouvre sa porte.",
+        "On vient de loin pour m'écouter. Le roi, lui, ne vient jamais.",
+        "Me voilà conseiller. Je conseille surtout de se méfier du lion.",
+        "Le complot a sa tête : la mienne."
+      ],
+      "morale": "Un peu de tout, bien retenu,\nVaut mieux qu'un trésor inconnu."
+    },
+    "geographie": {
+      "arrivee": "De là-haut, j'ai vu ton feu. Il est petit, mais bien placé.",
+      "feu": [
+        "La nuit, toutes les frontières se ressemblent.",
+        "Du château à ton feu, je connais trois chemins. Les gardes n'en connaissent qu'un.",
+        "Je tourne la tête, pas les cartes."
+      ],
+      "rate": ["Tu t'es perdu. C'est ainsi qu'on apprend la route.", "Reprends au dernier carrefour."],
+      "grades": [
+        "Je porte tes messages. Les gardes n'y voient que des plumes.",
+        "J'ai dessiné le royaume. Vu d'en haut, le château est minuscule.",
+        "J'ai passé la dernière montagne. Derrière, il y en avait une autre.",
+        "Les étoiles, le vent, et nous voilà arrivés avant le roi.",
+        "Tous les royaumes voisins connaissent ton nom, renard."
+      ],
+      "morale": "La carte ne fait pas la route,\nMais elle enlève plus d'un doute."
+    },
+    "histoire": {
+      "arrivee": "J'ai vu passer d'autres rois. Fais-moi une place.",
+      "feu": [
+        "Chaque roi se croit le dernier de la liste.",
+        "Mes bois tombent tous les ans et repoussent. Une couronne, c'est moins sûr.",
+        "Ce qui est arrivé une fois sait le chemin pour revenir."
+      ],
+      "rate": ["Le passé est patient. Relis-le.", "Une date t'échappe ? Elle ne bougera pas, elle."],
+      "grades": [
+        "J'ai recopié tant de vieilles pages que je m'y promène les yeux fermés.",
+        "J'ai rangé les siècles. Le règne du lion tient dans un tiroir.",
+        "On me demande des dates, je réponds par des histoires.",
+        "J'écris l'histoire du royaume. Il me manque la fin.",
+        "Le roi m'a nommé chroniqueur. Il a tort de me laisser la plume."
+      ],
+      "morale": "Les rois passent, le livre reste ;\nQui l'a lu craint bien moins leur geste."
+    },
+    "culture": {
+      "arrivee": "Un complot sans moi manquerait de couleurs.",
+      "feu": [
+        "Ne regarde pas ma traîne, écoute-moi. Enfin, regarde un peu quand même.",
+        "Le portrait du roi est raté : on lui a trouvé l'air intelligent.",
+        "Une belle œuvre se passe de garde. Un roi, non."
+      ],
+      "rate": ["Même les grands maîtres ont fait des brouillons.", "L'œil se forme. Regarde encore."],
+      "grades": [
+        "J'ai de la peinture sur les plumes, et cela me va très bien.",
+        "Je chante au château. Entre deux couplets, j'écoute aux portes.",
+        "On m'expose. Le roi demande lequel des deux est le tableau.",
+        "Je distingue le vrai du faux. Le lion, par exemple, est surtout une crinière.",
+        "Je paie les artistes, et aucun ne peindra plus le lion."
+      ],
+      "morale": "Belle plume attire les yeux,\nMais belle mémoire plaît mieux."
+    },
+    "religion": {
+      "arrivee": "J'ai marché longtemps. Ton feu fera une bonne étape.",
+      "feu": [
+        "Chaque peuple a levé les yeux, et chacun a raconté ce qu'il voyait.",
+        "Le roi se dit choisi par le ciel. Le ciel ne m'en a rien dit.",
+        "J'écoute toutes les histoires. Aucune ne finit sur un trône."
+      ],
+      "rate": ["La patience est une vertu. L'étude aussi.", "Le chemin est long, il ne s'est pas fâché."],
+      "grades": [
+        "J'apprends le silence. Dans un complot, cela sert.",
+        "Au monastère, tout se copie et rien ne s'oublie.",
+        "Du fond du chœur, on entend tout ce que murmure la cour.",
+        "Mon abbaye a cent portes. Les gardes en surveillent deux.",
+        "J'ai refusé de bénir la couronne du lion. Elle lui paraît déjà plus lourde."
+      ],
+      "morale": "Chacun prie à sa façon ;\nQui l'écoute y prend leçon."
+    },
+    "politique": {
+      "arrivee": "On parle d'argent, de pouvoir et de secrets ? Je reste.",
+      "feu": [
+        "Tout ce qui brille m'intéresse, surtout les comptes du royaume.",
+        "Je répète tout. C'est pour cela qu'on me dit tout.",
+        "Le roi promet beaucoup. J'ai noté les dates."
+      ],
+      "rate": ["Mauvais calcul. On refait les comptes ?", "Tu as perdu une voix, pas l'élection."],
+      "grades": [
+        "Me voilà élue de ma commune. J'ai voté pour moi.",
+        "Je rends la justice. Le lion n'aime pas la recevoir.",
+        "J'ai ouvert les livres du royaume. Il y a des trous, et ce ne sont pas des mites.",
+        "J'écris les lois. Le roi signe sans lire.",
+        "Le Trésor est entre mes pattes, et le roi n'a plus un sou."
+      ],
+      "morale": "Avant de croire une promesse,\nRegarde donc qui tient la caisse."
+    },
+    "savoir-vivre": {
+      "arrivee": "On ne complote pas les coudes sur la table. Je vais arranger cela.",
+      "feu": [
+        "Un complot commence à l'heure, ou ne commence pas.",
+        "Le lion mange avec ses griffes. Voilà pourquoi je suis ici.",
+        "Salue même tes ennemis. Cela les inquiète."
+      ],
+      "rate": ["Ce n'est pas grave. C'est seulement impoli.", "Redresse-toi, et recommençons."],
+      "grades": [
+        "Je sers à table. Les convives parlent, moi j'écoute.",
+        "Je tiens la traîne du roi. Il suffirait d'un pas de travers.",
+        "À la cour, je souris à tous. Ils cherchent encore pourquoi.",
+        "J'ai les clés du palais. Toutes, même celle de derrière.",
+        "C'est moi qui règle le protocole. Le roi sortira par la petite porte."
+      ],
+      "morale": "Politesse ne coûte rien\nEt se rappelle toujours bien."
+    },
+    "sport": {
+      "arrivee": "On m'a dit qu'il fallait pousser un roi. J'ai l'habitude.",
+      "feu": [
+        "Je me suis échauffé contre un chêne. Le chêne va mal.",
+        "Le lion dort vingt heures par jour. Moi, je m'entraîne.",
+        "Tu réfléchis, je fonce. À deux, on a une tactique."
+      ],
+      "rate": ["Relève-toi, on reprend. C'est cela, l'entraînement.", "Une manche de perdue, pas le match."],
+      "grades": [
+        "J'ai lâché la fourche pour l'écu. Le cheval respire.",
+        "Premier tournoi, premier adversaire dans le foin.",
+        "J'ai gagné devant le roi. Il a applaudi du bout des griffes.",
+        "J'ai ma bannière. Elle suit la tienne.",
+        "Me voilà chevalier. Montre-moi la porte du château, que je l'ouvre."
+      ],
+      "morale": "La force gagne la mêlée,\nLa ruse gagne la journée."
+    },
+    "savoir-inutile": {
+      "arrivee": "Je ne sers à rien, et j'ai beaucoup de choses à dire. Pousse-toi un peu.",
+      "feu": [
+        "J'ai voulu devenir grosse comme un bœuf. J'ai gardé la voix.",
+        "Le roi ne connaît pas la moitié de mes histoires. L'autre moitié parle de lui.",
+        "Une chose inutile bien racontée vaut un long discours."
+      ],
+      "rate": ["Faux, et pourtant c'était presque joli.", "Tu t'es enflé trop vite. Je connais."],
+      "grades": [
+        "Je crie les nouvelles sur la place. J'en invente une sur trois.",
+        "Une pirouette, un mot, et la foule en redemande.",
+        "Je jongle avec cinq sujets. Aucun n'est tombé, sauf ceux du roi.",
+        "On ne se méfie pas d'un fou. Grave erreur.",
+        "Je fais rire le roi. Pendant ce temps, il ne regarde pas la porte."
+      ],
+      "morale": "Savoir qui ne sert à personne\nSert le jour où nul ne soupçonne."
+    }
+  }
+}
