@@ -1,0 +1,137 @@
+{
+  "id": "sport-1-2",
+  "theme": "sport",
+  "etape": 1,
+  "lecon": 2,
+  "titre": "Des ballons plein la clairière",
+  "intro": "Un ballon roule entre les fougères. Le sanglier fonce dessus, et personne n’ose lui expliquer les règles.",
+  "epreuve": false,
+  "questions": [
+    {
+      "id": "spo-bal-0001",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Combien de joueurs une équipe de football aligne-t-elle sur le terrain ?",
+      "choix": [
+        "Onze",
+        "Treize",
+        "Sept",
+        "Quinze"
+      ],
+      "juste": 0,
+      "explication": "Un match dure deux fois 45 minutes, une durée fixée en 1896.",
+      "source": "Larousse, dictionnaire du collège, article « football » ; Larousse, encyclopédie en ligne, article « football »"
+    },
+    {
+      "id": "spo-bal-0002",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Au rugby, combien de points rapporte un essai ?",
+      "choix": [
+        "Trois",
+        "Sept",
+        "Deux",
+        "Cinq"
+      ],
+      "juste": 3,
+      "explication": "Il en valait trois autrefois, puis quatre, et cinq depuis 1992. La transformation en ajoute deux.",
+      "source": "Larousse, encyclopédie en ligne, article « rugby »"
+    },
+    {
+      "id": "spo-bal-0003",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Comment s’appelle la danse des All Blacks avant un match ?",
+      "choix": [
+        "La capoeira",
+        "Le haka",
+        "Le hula",
+        "La mêlée"
+      ],
+      "juste": 1,
+      "explication": "Le plus connu, Ka Mate, a été composé vers 1820 par un chef maori, Te Rauparaha.",
+      "source": "All Blacks, allblacks.com, « Ka Mate »"
+    },
+    {
+      "id": "spo-bal-0004",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Pour le tout premier match de basket, qu’avait-on accroché aux deux bouts de la salle ?",
+      "choix": [
+        "Des seaux à charbon",
+        "Des tonneaux vides",
+        "Des paniers de pêches",
+        "Des chapeaux melon"
+      ],
+      "juste": 2,
+      "explication": "Cela se passe en décembre 1891. Le professeur James Naismith publie ses treize règles le mois suivant.",
+      "source": "Comité international olympique, olympics.com, « Le Massachusetts, terre natale du basketball et du volleyball à cinq ans d’écart »"
+    },
+    {
+      "id": "spo-bal-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel pays accueille et gagne la première Coupe du monde de football, en 1930 ?",
+      "choix": [
+        "L’Uruguay",
+        "Le Brésil",
+        "L’Italie",
+        "L’Angleterre"
+      ],
+      "juste": 0,
+      "explication": "En finale, il bat l’Argentine quatre buts à deux.",
+      "source": "Encyclopædia Universalis, article « 1930 : 1re Coupe du monde de football »"
+    },
+    {
+      "id": "spo-bal-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Selon la légende, que fait l’élève William Webb Ellis pendant un match, en 1823 ?",
+      "choix": [
+        "Il crève le ballon",
+        "Il prend le ballon dans ses mains",
+        "Il invente le sifflet",
+        "Il marque contre son camp"
+      ],
+      "juste": 1,
+      "explication": "L’école se trouvait à Rugby, en Angleterre. Vraie ou non, l’histoire a donné son nom au trophée de la Coupe du monde.",
+      "source": "Larousse, encyclopédie en ligne, article « rugby »"
+    },
+    {
+      "id": "spo-bal-0007",
+      "type": "pastilles",
+      "niveau": "moyen",
+      "q": "Lesquelles de ces équipes jouent le Tournoi des Six Nations ?",
+      "choix": [
+        "L’Écosse",
+        "Le pays de Galles",
+        "L’Italie",
+        "La Nouvelle-Zélande",
+        "L’Espagne",
+        "L’Afrique du Sud"
+      ],
+      "justes": [
+        0,
+        1,
+        2
+      ],
+      "explication": "Les trois autres sont l’Angleterre, la France et l’Irlande. L’Italie est la dernière arrivée.",
+      "source": "Larousse, encyclopédie en ligne, article « rugby »"
+    },
+    {
+      "id": "spo-bal-0008",
+      "type": "qcm",
+      "niveau": "difficile",
+      "q": "Quel sport s’appelait « Mintonette » à ses débuts ?",
+      "choix": [
+        "Le badminton",
+        "Le handball",
+        "Le tennis de table",
+        "Le volley-ball"
+      ],
+      "juste": 3,
+      "explication": "William Morgan l’invente dans le Massachusetts, à seize kilomètres de l’endroit où le basket est né.",
+      "source": "Comité international olympique, olympics.com, « Le Massachusetts, terre natale du basketball et du volleyball à cinq ans d’écart »"
+    }
+  ]
+}

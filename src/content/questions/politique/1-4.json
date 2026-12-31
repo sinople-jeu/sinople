@@ -1,0 +1,137 @@
+{
+  "id": "politique-1-4",
+  "theme": "politique",
+  "etape": 1,
+  "lecon": 4,
+  "titre": "L’Europe et le monde",
+  "intro": "La pie revient de voyage avec une étoile dorée dans le bec. Il paraît qu’il y en a onze autres.",
+  "epreuve": false,
+  "questions": [
+    {
+      "id": "pol-mon-0001",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Combien d’étoiles compte le drapeau européen ?",
+      "choix": [
+        "Vingt-sept",
+        "Quinze",
+        "Six",
+        "Douze"
+      ],
+      "juste": 3,
+      "explication": "Le cercle d’étoiles représente l’unité et l’harmonie. Il n’y a donc pas une étoile par pays.",
+      "source": "Office des publications de l’Union européenne, « Découvrons l’Europe ! »"
+    },
+    {
+      "id": "pol-mon-0002",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "De quelle œuvre vient l’hymne européen ?",
+      "choix": [
+        "Le Requiem de Mozart",
+        "La Neuvième Symphonie de Beethoven",
+        "Le Carmen de Bizet",
+        "Les Quatre Saisons de Vivaldi"
+      ],
+      "juste": 1,
+      "explication": "C’est l’Ode à la joie, jouée sans paroles.",
+      "source": "Office des publications de l’Union européenne, « Découvrons l’Europe ! »"
+    },
+    {
+      "id": "pol-mon-0003",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Dans quelle ville six pays créent-ils la Communauté économique européenne, en 1957 ?",
+      "choix": [
+        "Rome",
+        "Genève",
+        "Bruxelles",
+        "Maastricht"
+      ],
+      "juste": 0,
+      "explication": "Les traités de Rome sont signés le 25 mars 1957. Le traité de Maastricht viendra en 1992.",
+      "source": "Larousse, encyclopédie en ligne, article « Union européenne »"
+    },
+    {
+      "id": "pol-mon-0004",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Lequel de ces pays est membre permanent du Conseil de sécurité de l’ONU ?",
+      "choix": [
+        "La France",
+        "Le Japon",
+        "L’Italie",
+        "L’Allemagne"
+      ],
+      "juste": 0,
+      "explication": "Les quatre autres sont la Chine, les États-Unis, le Royaume-Uni et la Russie. Chacun peut bloquer une décision avec son veto.",
+      "source": "Vie-publique.fr, fiche « Qu’est-ce que le droit de veto au Conseil de sécurité de l’ONU ? »"
+    },
+    {
+      "id": "pol-mon-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quand les pièces et les billets en euros arrivent-ils dans les porte-monnaie ?",
+      "choix": [
+        "Le 1er janvier 2007",
+        "Le 1er janvier 1999",
+        "Le 1er janvier 1993",
+        "Le 1er janvier 2002"
+      ],
+      "juste": 3,
+      "explication": "L’euro existait déjà depuis 1999, mais seulement dans les comptes.",
+      "source": "Larousse, encyclopédie en ligne, article « Union européenne »"
+    },
+    {
+      "id": "pol-mon-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Dans quelle ville se trouve la Banque centrale européenne ?",
+      "choix": [
+        "Luxembourg",
+        "Francfort",
+        "Bruxelles",
+        "Strasbourg"
+      ],
+      "juste": 1,
+      "explication": "À Strasbourg, c’est le Parlement européen. À Luxembourg, la Cour de justice.",
+      "source": "Larousse, encyclopédie en ligne, article « Union européenne »"
+    },
+    {
+      "id": "pol-mon-0007",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Dans quelle ville est signée la Charte des Nations unies, en 1945 ?",
+      "choix": [
+        "New York",
+        "Yalta",
+        "San Francisco",
+        "Genève"
+      ],
+      "juste": 2,
+      "explication": "Elle est signée le 26 juin 1945 et entre en vigueur le 24 octobre.",
+      "source": "Larousse, encyclopédie en ligne, article « Charte des Nations unies »"
+    },
+    {
+      "id": "pol-mon-0008",
+      "type": "pastilles",
+      "niveau": "difficile",
+      "q": "Lesquels de ces pays sont des fondateurs de l’Europe des Six ?",
+      "choix": [
+        "Le Danemark",
+        "Le Royaume-Uni",
+        "Le Luxembourg",
+        "L’Espagne",
+        "La Belgique",
+        "L’Italie"
+      ],
+      "justes": [
+        2,
+        4,
+        5
+      ],
+      "explication": "Les trois autres sont l’Allemagne, la France et les Pays-Bas. Le Danemark et le Royaume-Uni arrivent en 1973, l’Espagne en 1986.",
+      "source": "Office des publications de l’Union européenne, « Découvrons l’Europe ! » ; Larousse, encyclopédie en ligne, article « Union européenne »"
+    }
+  ]
+}

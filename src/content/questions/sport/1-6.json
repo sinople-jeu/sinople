@@ -1,0 +1,190 @@
+{
+  "id": "sport-1-6",
+  "theme": "sport",
+  "etape": 1,
+  "lecon": 6,
+  "titre": "Épreuve du Garçon d’écurie",
+  "intro": "Douze questions pour devenir Écuyer. Le sanglier gratte la terre : c’est sa façon d’encourager.",
+  "epreuve": true,
+  "questions": [
+    {
+      "id": "spo-ep1-0001",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel empereur romain met fin aux Jeux antiques, en 393 ?",
+      "choix": [
+        "Auguste",
+        "Jules César",
+        "Théodose",
+        "Néron"
+      ],
+      "juste": 2,
+      "explication": "Empereur chrétien, il interdit les cultes païens, et les Jeux avec eux.",
+      "source": "Comité international olympique, olympics.com, « La fin des Jeux Olympiques de l’Antiquité »"
+    },
+    {
+      "id": "spo-ep1-0002",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Pour quels Jeux d’été organise-t-on le premier parcours de la flamme depuis Olympie ?",
+      "choix": [
+        "Londres 1948",
+        "Athènes 1896",
+        "Paris 1924",
+        "Berlin 1936"
+      ],
+      "juste": 3,
+      "explication": "Le parcours de la flamme n’existait pas dans les premiers Jeux modernes.",
+      "source": "Larousse, encyclopédie en ligne, article « histoire des jeux Olympiques »"
+    },
+    {
+      "id": "spo-ep1-0003",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Dans quel sport Charlotte Cooper devient-elle championne olympique à Paris, en 1900 ?",
+      "choix": [
+        "La natation",
+        "Le tennis",
+        "L’escrime",
+        "Le tir à l’arc"
+      ],
+      "juste": 1,
+      "explication": "Avec Hélène de Pourtalès, en voile, c’est l’une des deux premières championnes olympiques de l’histoire.",
+      "source": "Comité international olympique, olympics.com, « Les premières femmes olympiennes »"
+    },
+    {
+      "id": "spo-ep1-0004",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Dans quelle ville plusieurs clubs adoptent-ils les règles du football, en 1863 ?",
+      "choix": [
+        "Londres",
+        "Montevideo",
+        "Paris",
+        "Glasgow"
+      ],
+      "juste": 0,
+      "explication": "Ils se retrouvent dans une taverne, le 26 octobre 1863.",
+      "source": "Larousse, encyclopédie en ligne, article « football »"
+    },
+    {
+      "id": "spo-ep1-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel Français marque 13 buts pendant la Coupe du monde de 1958 ?",
+      "choix": [
+        "Zinédine Zidane",
+        "Lucien Laurent",
+        "Michel Platini",
+        "Just Fontaine"
+      ],
+      "juste": 3,
+      "explication": "Lucien Laurent, lui, a marqué le tout premier but de l’histoire de la Coupe du monde, en 1930.",
+      "source": "UEFA, uefa.com, « Deuxième étoile pour la France » ; Encyclopædia Universalis, article « 1930 : 1re Coupe du monde de football »"
+    },
+    {
+      "id": "spo-ep1-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Dans quel pays le basket a-t-il été inventé ?",
+      "choix": [
+        "La France",
+        "Les États-Unis",
+        "L’Angleterre",
+        "Le Canada"
+      ],
+      "juste": 1,
+      "explication": "C’était à Springfield, dans le Massachusetts. Son inventeur, James Naismith, était né au Canada.",
+      "source": "Comité international olympique, olympics.com, « Le Massachusetts, terre natale du basketball et du volleyball à cinq ans d’écart »"
+    },
+    {
+      "id": "spo-ep1-0007",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Au tennis, à quel score joue-t-on le jeu décisif, ou tie-break ?",
+      "choix": [
+        "Trois jeux partout",
+        "Cinq jeux partout",
+        "Six jeux partout",
+        "Dix jeux partout"
+      ],
+      "juste": 2,
+      "explication": "Il faut sept points pour le gagner, avec deux points d’écart. On l’utilise depuis 1970.",
+      "source": "Larousse, encyclopédie en ligne, article « tennis »"
+    },
+    {
+      "id": "spo-ep1-0008",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "En 1975, sur quelle avenue le Tour de France arrive-t-il pour la première fois ?",
+      "choix": [
+        "Les Champs-Élysées",
+        "La Canebière",
+        "L’avenue Foch",
+        "La promenade des Anglais"
+      ],
+      "juste": 0,
+      "explication": "Les coureurs y étaient déjà passés en 1908.",
+      "source": "Larousse, encyclopédie en ligne, article « Tour de France »"
+    },
+    {
+      "id": "spo-ep1-0009",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Combien d’épreuves compte un heptathlon ?",
+      "choix": [
+        "Dix",
+        "Sept",
+        "Huit",
+        "Cinq"
+      ],
+      "juste": 1,
+      "explication": "« Hepta » veut dire sept en grec. Dans un décathlon, il y en a dix.",
+      "source": "La Culture générale, « Décathlon, heptathlon, pentathlon, triathlon : quelle différence ? » ; Office québécois de la langue française, « décathlon »"
+    },
+    {
+      "id": "spo-ep1-0010",
+      "type": "qcm",
+      "niveau": "difficile",
+      "q": "Quel Australien réussit deux fois le Grand Chelem, en 1962 et en 1969 ?",
+      "choix": [
+        "Fred Perry",
+        "Björn Borg",
+        "Donald Budge",
+        "Rod Laver"
+      ],
+      "juste": 3,
+      "explication": "Avant lui, un seul homme y était arrivé : l’Américain Donald Budge, en 1938.",
+      "source": "Encyclopædia Universalis, article « Laver (Rod) »"
+    },
+    {
+      "id": "spo-ep1-0011",
+      "type": "molette",
+      "niveau": "difficile",
+      "q": "Avec combien de secondes d’avance Greg LeMond gagne-t-il le Tour de France 1989 ?",
+      "min": 1,
+      "max": 60,
+      "pas": 1,
+      "juste": 8,
+      "tolerance": 1,
+      "explication": "Huit secondes, après trois semaines de course.",
+      "source": "Larousse, encyclopédie en ligne, article « Tour de France »",
+      "unite": "s"
+    },
+    {
+      "id": "spo-ep1-0012",
+      "type": "ordre",
+      "niveau": "difficile",
+      "q": "Remets ces premières fois dans l’ordre, de la plus ancienne à la plus récente.",
+      "elements": [
+        "Les championnats de France de tennis",
+        "Les Jeux olympiques modernes",
+        "Le Tour de France",
+        "La Coupe du monde de football",
+        "La Coupe du monde de rugby"
+      ],
+      "explication": "1891, 1896, 1903, 1930 et 1987.",
+      "source": "Larousse, encyclopédie en ligne, article « tournoi des Internationaux de France » ; Larousse, encyclopédie en ligne, article « histoire des jeux Olympiques » ; Larousse, encyclopédie en ligne, article « Tour de France » ; Encyclopædia Universalis, article « 1930 : 1re Coupe du monde de football » ; Larousse, encyclopédie en ligne, article « rugby »"
+    }
+  ]
+}

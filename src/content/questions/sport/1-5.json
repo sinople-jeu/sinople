@@ -1,0 +1,129 @@
+{
+  "id": "sport-1-5",
+  "theme": "sport",
+  "etape": 1,
+  "lecon": 5,
+  "titre": "Les légendes",
+  "intro": "Autour du feu, chacun raconte son champion. Le sanglier écoute, et bombe un peu le torse.",
+  "epreuve": false,
+  "questions": [
+    {
+      "id": "spo-leg-0001",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "De quel pays vient le sprinteur Usain Bolt ?",
+      "choix": [
+        "Cuba",
+        "La Jamaïque",
+        "Les États-Unis",
+        "Le Kenya"
+      ],
+      "juste": 1,
+      "explication": "En 2009, à Berlin, il court le 100 mètres en 9 secondes 58.",
+      "source": "Larousse, encyclopédie en ligne, article « Usain Bolt »"
+    },
+    {
+      "id": "spo-leg-0002",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Avec quelle équipe nationale Pelé a-t-il gagné la Coupe du monde ?",
+      "choix": [
+        "Le Portugal",
+        "L’Uruguay",
+        "Le Brésil",
+        "L’Argentine"
+      ],
+      "juste": 2,
+      "explication": "Il la gagne en 1958, avant ses 18 ans, puis encore en 1962 et en 1970.",
+      "source": "Larousse, encyclopédie en ligne, article « Pelé »"
+    },
+    {
+      "id": "spo-leg-0003",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Dans quel sport l’Américain Michael Phelps est-il devenu une légende ?",
+      "choix": [
+        "La boxe",
+        "La natation",
+        "Le basket",
+        "Le cyclisme"
+      ],
+      "juste": 1,
+      "explication": "Avant les Jeux de Pékin, en 2008, il avait annoncé combien de médailles d’or il voulait. Il a tenu parole.",
+      "source": "Larousse, encyclopédie en ligne, article « JO de Pékin (2008) » ; Encyclopædia Universalis, article « Phelps (Michael) »"
+    },
+    {
+      "id": "spo-leg-0004",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Sous quel nom le boxeur Cassius Clay est-il devenu célèbre ?",
+      "choix": [
+        "Joe Frazier",
+        "George Foreman",
+        "Mohamed Ali",
+        "Sugar Ray Robinson"
+      ],
+      "juste": 2,
+      "explication": "En 1974, à Kinshasa, il affronte George Foreman, le champion du monde.",
+      "source": "Encyclopædia Universalis, article « Foreman (George) »"
+    },
+    {
+      "id": "spo-leg-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quelle gymnaste obtient la note parfaite de 10 aux Jeux de Montréal, en 1976 ?",
+      "choix": [
+        "Nadia Comaneci",
+        "Charlotte Cooper",
+        "Nelli Kim",
+        "Suzanne Lenglen"
+      ],
+      "juste": 0,
+      "explication": "La Roumaine n’a que 14 ans. Elle repart avec cinq médailles, dont trois en or.",
+      "source": "MEM, Centre des mémoires montréalaises, « Nadia Comaneci, la reine des Jeux »"
+    },
+    {
+      "id": "spo-leg-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel athlète gagne quatre médailles d’or aux Jeux de Berlin, en 1936 ?",
+      "choix": [
+        "Mark Spitz",
+        "Usain Bolt",
+        "Carl Lewis",
+        "Jesse Owens"
+      ],
+      "juste": 3,
+      "explication": "Il gagne le 100 mètres, le 200 mètres, le relais et le saut en longueur.",
+      "source": "Larousse, encyclopédie en ligne, article « JO de Berlin (1936) »"
+    },
+    {
+      "id": "spo-leg-0007",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel sport le Japonais Jigoro Kano crée-t-il en 1882 ?",
+      "choix": [
+        "Le judo",
+        "Le sumo",
+        "Le karaté",
+        "Le kendo"
+      ],
+      "juste": 0,
+      "explication": "Dans sa première salle, à Tokyo, il n’avait que neuf élèves.",
+      "source": "Larousse, encyclopédie en ligne, article « judo »"
+    },
+    {
+      "id": "spo-leg-0008",
+      "type": "molette",
+      "niveau": "difficile",
+      "q": "Combien de médailles d’or Michael Phelps gagne-t-il aux Jeux de Pékin, en 2008 ?",
+      "min": 1,
+      "max": 12,
+      "pas": 1,
+      "juste": 8,
+      "tolerance": 0,
+      "explication": "Huit, soit une de plus que Mark Spitz à Munich, en 1972.",
+      "source": "Larousse, encyclopédie en ligne, article « JO de Pékin (2008) » ; Encyclopædia Universalis, article « Phelps (Michael) »"
+    }
+  ]
+}

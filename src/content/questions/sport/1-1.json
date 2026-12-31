@@ -1,0 +1,131 @@
+{
+  "id": "sport-1-1",
+  "theme": "sport",
+  "etape": 1,
+  "lecon": 1,
+  "titre": "D’Olympie aux cinq anneaux",
+  "intro": "Le sanglier s’échauffe autour du feu. Il a entendu parler d’une couronne, et il espère que ça se mange.",
+  "epreuve": false,
+  "questions": [
+    {
+      "id": "spo-jo-0001",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quel Français a relancé les Jeux olympiques à la fin du XIXe siècle ?",
+      "choix": [
+        "Jules Rimet",
+        "Pierre de Coubertin",
+        "Henri Desgrange",
+        "Roland Garros"
+      ],
+      "juste": 1,
+      "explication": "Il présente son projet à la Sorbonne en novembre 1892.",
+      "source": "Larousse, encyclopédie en ligne, article « histoire des jeux Olympiques »"
+    },
+    {
+      "id": "spo-jo-0002",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Dans quelle ville ont lieu les premiers Jeux olympiques modernes, en 1896 ?",
+      "choix": [
+        "Londres",
+        "Rome",
+        "Paris",
+        "Athènes"
+      ],
+      "juste": 3,
+      "explication": "Ils reviennent ensuite tous les quatre ans, sauf pendant les deux guerres mondiales.",
+      "source": "Larousse, encyclopédie en ligne, article « histoire des jeux Olympiques »"
+    },
+    {
+      "id": "spo-jo-0003",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Que représentent les cinq anneaux olympiques ?",
+      "choix": [
+        "Les cinq premiers sports",
+        "Les cinq continents",
+        "Les cinq sens",
+        "Les cinq pays fondateurs"
+      ],
+      "juste": 1,
+      "explication": "Coubertin les dessine en 1913. Ils sont bleu, jaune, noir, vert et rouge.",
+      "source": "Comité international olympique, olympics.com, « Les anneaux olympiques »"
+    },
+    {
+      "id": "spo-jo-0004",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "En l’honneur de quel dieu les Grecs organisaient-ils les Jeux d’Olympie ?",
+      "choix": [
+        "Arès",
+        "Poséidon",
+        "Apollon",
+        "Zeus"
+      ],
+      "juste": 3,
+      "explication": "On fait commencer ces Jeux en 776 avant J.-C. Ils ont duré plus de mille ans.",
+      "source": "Comité international olympique, olympics.com, « Bienvenue aux Jeux Olympiques de l’Antiquité » ; Comité international olympique, olympics.com, « La fin des Jeux Olympiques de l’Antiquité »"
+    },
+    {
+      "id": "spo-jo-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Que veut dire la devise latine « Citius, Altius, Fortius » ?",
+      "choix": [
+        "Plus vite, plus haut, plus fort",
+        "L’important, c’est de participer",
+        "Un esprit sain dans un corps sain",
+        "Courage, honneur, victoire"
+      ],
+      "juste": 0,
+      "explication": "La formule vient d’Henri Didon, un ami de Coubertin. Le CIO l’adopte en 1894.",
+      "source": "Larousse, encyclopédie en ligne, article « histoire des jeux Olympiques »"
+    },
+    {
+      "id": "spo-jo-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Où ont lieu les premiers Jeux d’hiver, en 1924 ?",
+      "choix": [
+        "Grenoble",
+        "Albertville",
+        "Chamonix",
+        "Saint-Moritz"
+      ],
+      "juste": 2,
+      "explication": "Jusqu’en 1992, les Jeux d’hiver et d’été tombaient la même année.",
+      "source": "Larousse, encyclopédie en ligne, article « histoire des jeux Olympiques »"
+    },
+    {
+      "id": "spo-jo-0007",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "À quels Jeux des femmes participent-elles pour la première fois ?",
+      "choix": [
+        "Athènes 1896",
+        "Berlin 1936",
+        "Paris 1900",
+        "Rome 1960"
+      ],
+      "juste": 2,
+      "explication": "Elles étaient 22, sur 997 athlètes. À Paris, en 2024, elles étaient la moitié.",
+      "source": "Comité international olympique, olympics.com, « Les premières femmes olympiennes »"
+    },
+    {
+      "id": "spo-jo-0008",
+      "type": "ordre",
+      "niveau": "difficile",
+      "q": "Remets ces Jeux d’été dans l’ordre, du plus ancien au plus récent.",
+      "elements": [
+        "Anvers",
+        "Berlin",
+        "Rome",
+        "Munich",
+        "Barcelone"
+      ],
+      "explication": "1920, 1936, 1960, 1972 et 1992.",
+      "source": "Larousse, encyclopédie en ligne, article « histoire des jeux Olympiques »"
+    }
+  ]
+}

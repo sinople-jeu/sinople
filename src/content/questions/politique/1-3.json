@@ -1,0 +1,129 @@
+{
+  "id": "politique-1-3",
+  "theme": "politique",
+  "etape": 1,
+  "lecon": 3,
+  "titre": "Des urnes et des lois",
+  "intro": "La pie glisse un caillou brillant dans une souche creuse. Elle appelle ça voter.",
+  "epreuve": false,
+  "questions": [
+    {
+      "id": "pol-vot-0001",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "À partir de quel âge peut-on voter en France ?",
+      "choix": [
+        "25 ans",
+        "18 ans",
+        "16 ans",
+        "21 ans"
+      ],
+      "juste": 1,
+      "explication": "Avant la loi de 1974, il fallait attendre 21 ans.",
+      "source": "Vie-publique.fr, fiche « Quelles sont les étapes de la conquête du droit de vote ? »"
+    },
+    {
+      "id": "pol-vot-0002",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "En quelle année les Françaises obtiennent-elles le droit de vote ?",
+      "choix": [
+        "1848",
+        "1968",
+        "1918",
+        "1944"
+      ],
+      "juste": 3,
+      "explication": "L’ordonnance est signée le 21 avril 1944. Elles votent pour la première fois aux élections municipales du printemps 1945.",
+      "source": "Vie-publique.fr, fiche « Quelles sont les étapes de la conquête du droit de vote ? »"
+    },
+    {
+      "id": "pol-vot-0003",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Comment appelle-t-on un texte de loi présenté par le gouvernement ?",
+      "choix": [
+        "Une proposition de loi",
+        "Un amendement",
+        "Une motion",
+        "Un projet de loi"
+      ],
+      "juste": 3,
+      "explication": "Quand le texte vient d’un député ou d’un sénateur, on parle de proposition de loi.",
+      "source": "Vie-publique.fr, fiche « Quelles sont les étapes du vote d’une loi ? »"
+    },
+    {
+      "id": "pol-vot-0004",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Comment s’appelle une modification proposée à un texte de loi ?",
+      "choix": [
+        "Un amendement",
+        "Un préambule",
+        "Un référendum",
+        "Un décret"
+      ],
+      "juste": 0,
+      "explication": "Les parlementaires votent chaque article et chaque amendement, puis le texte entier.",
+      "source": "Vie-publique.fr, fiche « Quelles sont les étapes du vote d’une loi ? »"
+    },
+    {
+      "id": "pol-vot-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel nom donne-t-on au va-et-vient d’un texte entre l’Assemblée nationale et le Sénat ?",
+      "choix": [
+        "Le relais",
+        "Le carrousel",
+        "La navette",
+        "La passerelle"
+      ],
+      "juste": 2,
+      "explication": "Elle s’arrête quand les deux chambres votent exactement le même texte.",
+      "source": "Vie-publique.fr, fiche « Quelles sont les étapes du vote d’une loi ? »"
+    },
+    {
+      "id": "pol-vot-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Où une loi doit-elle être publiée pour entrer en vigueur ?",
+      "choix": [
+        "Dans Le Monde",
+        "Au Journal officiel",
+        "Sur la porte des mairies",
+        "Au Code civil"
+      ],
+      "juste": 1,
+      "explication": "Avant cela, le président de la République a quinze jours pour la promulguer.",
+      "source": "Vie-publique.fr, fiche « Quelles sont les étapes du vote d’une loi ? »"
+    },
+    {
+      "id": "pol-vot-0007",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Au temps du suffrage censitaire, que fallait-il faire pour avoir le droit de voter ?",
+      "choix": [
+        "Savoir lire et écrire",
+        "Être marié",
+        "Payer assez d’impôt",
+        "Avoir été soldat"
+      ],
+      "juste": 2,
+      "explication": "Le cens est un impôt direct. En 1791, il faut aussi être un homme et avoir plus de 25 ans.",
+      "source": "Vie-publique.fr, fiche « Quelles sont les étapes de la conquête du droit de vote ? »"
+    },
+    {
+      "id": "pol-vot-0008",
+      "type": "molette",
+      "niveau": "difficile",
+      "q": "En quelle année la IIe République adopte-t-elle le suffrage universel masculin ?",
+      "min": 1780,
+      "max": 1880,
+      "pas": 1,
+      "juste": 1848,
+      "tolerance": 2,
+      "explication": "Le décret est daté du 5 mars 1848. Tous les hommes peuvent voter dès 21 ans.",
+      "source": "Vie-publique.fr, fiche « Quelles sont les étapes de la conquête du droit de vote ? »"
+    }
+  ]
+}
