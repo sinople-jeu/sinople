@@ -1,0 +1,137 @@
+{
+  "id": "sport-1-3",
+  "theme": "sport",
+  "etape": 1,
+  "lecon": 3,
+  "titre": "Jeu, set et match",
+  "intro": "Le sanglier a trouvé une raquette. Il ne reste déjà plus beaucoup de cordes.",
+  "epreuve": false,
+  "questions": [
+    {
+      "id": "spo-ten-0001",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Sur quelle surface se joue le tournoi de Roland-Garros ?",
+      "choix": [
+        "Le gazon",
+        "Le ciment",
+        "Le parquet",
+        "La terre battue"
+      ],
+      "juste": 3,
+      "explication": "Le gazon, c’est à Wimbledon.",
+      "source": "Larousse, encyclopédie en ligne, article « tennis »"
+    },
+    {
+      "id": "spo-ten-0002",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Qui était Roland Garros ?",
+      "choix": [
+        "Un maire de Paris",
+        "Un joueur de tennis",
+        "Un aviateur",
+        "Un architecte"
+      ],
+      "juste": 2,
+      "explication": "En 1913, il est le premier à traverser la Méditerranée en avion. Il meurt au combat en 1918, dix ans avant l’ouverture du stade.",
+      "source": "Larousse, encyclopédie en ligne, article « tournoi des Internationaux de France »"
+    },
+    {
+      "id": "spo-ten-0003",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Au tennis, quel point vient après 15 et 30 ?",
+      "choix": [
+        "50",
+        "40",
+        "45",
+        "35"
+      ],
+      "juste": 1,
+      "explication": "À 40 partout, il faut encore deux points d’écart pour gagner le jeu.",
+      "source": "Larousse, encyclopédie en ligne, article « tennis »"
+    },
+    {
+      "id": "spo-ten-0004",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "De quel jeu le tennis descend-il ?",
+      "choix": [
+        "Le jeu de paume",
+        "La soule",
+        "Le croquet",
+        "La pelote basque"
+      ],
+      "juste": 0,
+      "explication": "Sous Henri IV, Paris comptait environ 250 salles de jeu de paume.",
+      "source": "Larousse, encyclopédie en ligne, article « tennis »"
+    },
+    {
+      "id": "spo-ten-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "De quel mot français vient le mot « tennis » ?",
+      "choix": [
+        "Tenue",
+        "Tenez",
+        "Tennessee",
+        "Tenir"
+      ],
+      "juste": 1,
+      "explication": "Les joueurs de paume criaient « tenez ! » avant de servir. Les Anglais ont gardé le mot, à leur façon.",
+      "source": "Larousse, encyclopédie en ligne, article « tennis »"
+    },
+    {
+      "id": "spo-ten-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel Français gagne le simple messieurs à Roland-Garros en 1983 ?",
+      "choix": [
+        "Yannick Noah",
+        "René Lacoste",
+        "Marcel Bernard",
+        "Henri Leconte"
+      ],
+      "juste": 0,
+      "explication": "Il bat le Suédois Mats Wilander en finale. Avant lui, il faut remonter à Marcel Bernard, en 1946.",
+      "source": "Larousse, encyclopédie en ligne, article « tournoi des Internationaux de France »"
+    },
+    {
+      "id": "spo-ten-0007",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quelle joueuse française remporte six fois les championnats de France entre 1920 et 1926 ?",
+      "choix": [
+        "Justine Henin",
+        "Steffi Graf",
+        "Chris Evert",
+        "Suzanne Lenglen"
+      ],
+      "juste": 3,
+      "explication": "C’est l’une des premières grandes vedettes du tennis.",
+      "source": "Larousse, encyclopédie en ligne, article « tournoi des Internationaux de France » ; Larousse, encyclopédie en ligne, article « tennis »"
+    },
+    {
+      "id": "spo-ten-0008",
+      "type": "pastilles",
+      "niveau": "difficile",
+      "q": "Lesquels de ces joueurs faisaient partie des Quatre Mousquetaires ?",
+      "choix": [
+        "René Lacoste",
+        "Henri Cochet",
+        "Jean Borotra",
+        "Roland Garros",
+        "Henri Leconte",
+        "Yannick Noah"
+      ],
+      "justes": [
+        0,
+        1,
+        2
+      ],
+      "explication": "Le quatrième est Jacques Brugnon. Ensemble, ils gagnent la Coupe Davis en 1927, aux États-Unis.",
+      "source": "Larousse, encyclopédie en ligne, article « tournoi des Internationaux de France »"
+    }
+  ]
+}

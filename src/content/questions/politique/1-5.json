@@ -1,0 +1,131 @@
+{
+  "id": "politique-1-5",
+  "theme": "politique",
+  "etape": 1,
+  "lecon": 5,
+  "titre": "Le prix des choses",
+  "intro": "Une noisette valait deux glands hier, et trois ce matin. La pie trouve ça louche et sort son carnet.",
+  "epreuve": false,
+  "questions": [
+    {
+      "id": "pol-eco-0001",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Comment appelle-t-on une hausse durable et générale des prix ?",
+      "choix": [
+        "La faillite",
+        "L’inflation",
+        "La récession",
+        "La déflation"
+      ],
+      "juste": 1,
+      "explication": "Avec la même somme, on achète alors moins de choses. La déflation, c’est le mouvement inverse.",
+      "source": "Ministère de l’Économie, economie.gouv.fr, Facileco, « Dico de l’éco »"
+    },
+    {
+      "id": "pol-eco-0002",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Que veut dire TVA ?",
+      "choix": [
+        "Taxe sur la valeur ajoutée",
+        "Taxe sur la vente annuelle",
+        "Tarif de vente autorisé",
+        "Total des ventes et achats"
+      ],
+      "juste": 0,
+      "explication": "Ce sont les consommateurs qui la supportent, mais les entreprises qui la versent à l’État.",
+      "source": "Vie-publique.fr, fiche « Qu’est-ce que la TVA ? »"
+    },
+    {
+      "id": "pol-eco-0003",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Que mesure le PIB d’un pays ?",
+      "choix": [
+        "Sa population",
+        "Sa surface cultivée",
+        "Sa production",
+        "Sa dette"
+      ],
+      "juste": 2,
+      "explication": "PIB veut dire produit intérieur brut. On additionne les valeurs ajoutées des entreprises et des administrations.",
+      "source": "Ministère de l’Économie, economie.gouv.fr, Facileco, « Dico de l’éco »"
+    },
+    {
+      "id": "pol-eco-0004",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Un seul vendeur face à de nombreux acheteurs : comment s’appelle cette situation ?",
+      "choix": [
+        "Un krach",
+        "Un troc",
+        "Un marché aux puces",
+        "Un monopole"
+      ],
+      "juste": 3,
+      "explication": "Sans concurrent, c’est le vendeur qui fixe son prix.",
+      "source": "Ministère de l’Économie, economie.gouv.fr, Facileco, « Dico de l’éco »"
+    },
+    {
+      "id": "pol-eco-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quand on achète une action, que possède-t-on ?",
+      "choix": [
+        "Un lingot à la banque",
+        "Une part d’une entreprise",
+        "Une part de la dette de l’État",
+        "Un droit de douane"
+      ],
+      "juste": 1,
+      "explication": "Elle donne aussi le droit de voter à l’assemblée des actionnaires.",
+      "source": "Ministère de l’Économie, economie.gouv.fr, Facileco, « Dico de l’éco »"
+    },
+    {
+      "id": "pol-eco-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Dans quel pays la TVA est-elle née, en 1954 ?",
+      "choix": [
+        "La Suède",
+        "Les États-Unis",
+        "La France",
+        "L’Allemagne"
+      ],
+      "juste": 2,
+      "explication": "L’idée vient d’un inspecteur des finances, Maurice Lauré.",
+      "source": "Vie-publique.fr, fiche « Qu’est-ce que la TVA ? » ; Herodote.net, « 10 avril 1954 : création de la TVA »"
+    },
+    {
+      "id": "pol-eco-0007",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel penseur écossais est resté célèbre pour sa « main invisible » ?",
+      "choix": [
+        "David Hume",
+        "James Watt",
+        "Karl Marx",
+        "Adam Smith"
+      ],
+      "juste": 3,
+      "explication": "Le plus drôle, c’est qu’il n’emploie l’expression qu’une seule fois dans son œuvre. Son grand livre paraît en 1776.",
+      "source": "Ministère de l’Économie, economie.gouv.fr, Facileco, « Adam Smith »"
+    },
+    {
+      "id": "pol-eco-0008",
+      "type": "qcm",
+      "niveau": "difficile",
+      "q": "À partir de quand parle-t-on de récession ?",
+      "choix": [
+        "Deux trimestres de suite de recul du PIB",
+        "Trois ans de déficit de l’État",
+        "Un mois de hausse des prix",
+        "Une année sans aucune exportation"
+      ],
+      "juste": 0,
+      "explication": "On dit aussi « croissance négative », ce qui est une façon élégante de dire que ça baisse.",
+      "source": "Ministère de l’Économie, economie.gouv.fr, Facileco, « Dico de l’éco »"
+    }
+  ]
+}

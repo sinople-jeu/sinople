@@ -1,0 +1,130 @@
+{
+  "id": "politique-1-1",
+  "theme": "politique",
+  "etape": 1,
+  "lecon": 1,
+  "titre": "La maison République",
+  "intro": "La pie a rapporté un ruban bleu, blanc, rouge. Elle refuse de dire où elle l’a trouvé.",
+  "epreuve": false,
+  "questions": [
+    {
+      "id": "pol-rep-0001",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quelle est la devise de la République française ?",
+      "choix": [
+        "Honneur et Patrie",
+        "Travail, Famille, Patrie",
+        "Un pour tous, tous pour un",
+        "Liberté, Égalité, Fraternité"
+      ],
+      "juste": 3,
+      "explication": "On la grave sur les façades des bâtiments publics à partir de 1880.",
+      "source": "Vie-publique.fr, fiche « Quels sont les symboles et les emblèmes de la Ve République ? »"
+    },
+    {
+      "id": "pol-rep-0002",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Qui a composé La Marseillaise ?",
+      "choix": [
+        "Jean-Baptiste Lully",
+        "Rouget de Lisle",
+        "Georges Bizet",
+        "Hector Berlioz"
+      ],
+      "juste": 1,
+      "explication": "En 1792, c’est d’abord un chant de guerre écrit pour l’armée du Rhin.",
+      "source": "Vie-publique.fr, fiche « Quels sont les symboles et les emblèmes de la Ve République ? »"
+    },
+    {
+      "id": "pol-rep-0003",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quel prénom porte la femme qui représente la République ?",
+      "choix": [
+        "Jeanne",
+        "Lucie",
+        "Marianne",
+        "Victoire"
+      ],
+      "juste": 2,
+      "explication": "Son visage s’impose à partir des années 1880. L’origine de son prénom, elle, reste mal connue.",
+      "source": "Vie-publique.fr, fiche « Quels sont les symboles et les emblèmes de la Ve République ? »"
+    },
+    {
+      "id": "pol-rep-0004",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Sous quelle République vivons-nous depuis 1958 ?",
+      "choix": [
+        "La Ve République",
+        "La IVe République",
+        "La IIIe République",
+        "La VIe République"
+      ],
+      "juste": 0,
+      "explication": "Sa Constitution est promulguée le 4 octobre 1958.",
+      "source": "Larousse, encyclopédie en ligne, article « Constitution française de 1958 »"
+    },
+    {
+      "id": "pol-rep-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Qui présente aux Français la Constitution de 1958, place de la République à Paris ?",
+      "choix": [
+        "Léon Blum",
+        "Charles de Gaulle",
+        "Georges Pompidou",
+        "François Mitterrand"
+      ],
+      "juste": 1,
+      "explication": "Il choisit le 4 septembre, anniversaire de la proclamation de la République en 1870. Le référendum a lieu à la fin du même mois.",
+      "source": "Larousse, encyclopédie en ligne, article « Constitution française de 1958 »"
+    },
+    {
+      "id": "pol-rep-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "La fête du 14 juillet rappelle la prise de la Bastille. Quel autre événement rappelle-t-elle ?",
+      "choix": [
+        "La mort de Louis XVI",
+        "Le serment du Jeu de paume",
+        "La Fête de la Fédération",
+        "Le sacre de Napoléon"
+      ],
+      "juste": 2,
+      "explication": "La Fête de la Fédération a lieu le 14 juillet 1790, un an jour pour jour après la prise de la Bastille.",
+      "source": "Vie-publique.fr, fiche « Quels sont les symboles et les emblèmes de la Ve République ? »"
+    },
+    {
+      "id": "pol-rep-0007",
+      "type": "qcm",
+      "niveau": "difficile",
+      "q": "Dans quelle ville La Marseillaise a-t-elle été composée ?",
+      "choix": [
+        "Paris",
+        "Marseille",
+        "Lyon",
+        "Strasbourg"
+      ],
+      "juste": 3,
+      "explication": "Malgré son nom, elle est née à Strasbourg. La Convention en fait l’hymne national en 1795.",
+      "source": "Vie-publique.fr, fiche « Quels sont les symboles et les emblèmes de la Ve République ? »"
+    },
+    {
+      "id": "pol-rep-0008",
+      "type": "ordre",
+      "niveau": "difficile",
+      "q": "Remets ces moments dans l’ordre, du plus ancien au plus récent.",
+      "elements": [
+        "Le drapeau tricolore prend sa forme définitive",
+        "Le 14 juillet devient la fête nationale",
+        "La Constitution de la Ve République est promulguée",
+        "Le mandat du président passe à cinq ans"
+      ],
+      "explication": "1794, 1880, 1958 et 2000.",
+      "source": "Vie-publique.fr, fiche « Quels sont les symboles et les emblèmes de la Ve République ? » ; Larousse, encyclopédie en ligne, article « Constitution française de 1958 » ; Vie-publique.fr, fiche « Quel est le rôle du président de la République dans les institutions ? »"
+    }
+  ]
+}

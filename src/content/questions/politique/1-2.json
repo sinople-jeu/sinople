@@ -1,0 +1,136 @@
+{
+  "id": "politique-1-2",
+  "theme": "politique",
+  "etape": 1,
+  "lecon": 2,
+  "titre": "Qui fait quoi ?",
+  "intro": "Perchée sur une branche, la pie joue tous les rôles à la fois : le président, le ministre et le député qui râle.",
+  "epreuve": false,
+  "questions": [
+    {
+      "id": "pol-ins-0001",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Pour combien de temps le président de la République est-il élu ?",
+      "choix": [
+        "Cinq ans",
+        "Quatre ans",
+        "Six ans",
+        "Sept ans"
+      ],
+      "juste": 0,
+      "explication": "Il ne peut pas enchaîner plus de deux mandats de suite.",
+      "source": "Élysée, elysee.fr, « Le Président dans la Constitution »"
+    },
+    {
+      "id": "pol-ins-0002",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Qui nomme le Premier ministre ?",
+      "choix": [
+        "Le Conseil constitutionnel",
+        "Le Sénat",
+        "L’Assemblée nationale",
+        "Le président de la République"
+      ],
+      "juste": 3,
+      "explication": "Les autres ministres sont ensuite nommés sur proposition du Premier ministre.",
+      "source": "Élysée, elysee.fr, « Le Président dans la Constitution »"
+    },
+    {
+      "id": "pol-ins-0003",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Comment appelle-t-on les élus de l’Assemblée nationale ?",
+      "choix": [
+        "Les députés",
+        "Les préfets",
+        "Les sénateurs",
+        "Les conseillers d’État"
+      ],
+      "juste": 0,
+      "explication": "Ils sont 577, élus pour cinq ans lors des élections législatives.",
+      "source": "Vie-publique.fr, fiche « Comment définir le Parlement ? »"
+    },
+    {
+      "id": "pol-ins-0004",
+      "type": "qcm",
+      "niveau": "facile",
+      "q": "Quelles sont les deux chambres du Parlement français ?",
+      "choix": [
+        "Le Sénat et le Conseil d’État",
+        "L’Élysée et Matignon",
+        "L’Assemblée nationale et le Sénat",
+        "L’Assemblée nationale et la Cour des comptes"
+      ],
+      "juste": 2,
+      "explication": "Un Parlement à deux chambres, cela s’appelle le bicamérisme.",
+      "source": "Vie-publique.fr, fiche « Comment définir le Parlement ? »"
+    },
+    {
+      "id": "pol-ins-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Qui peut renverser le gouvernement en votant une motion de censure ?",
+      "choix": [
+        "Les sénateurs",
+        "Les députés",
+        "Les membres du Conseil constitutionnel",
+        "Les maires"
+      ],
+      "juste": 1,
+      "explication": "Les sénateurs, eux, n’ont pas ce pouvoir.",
+      "source": "Vie-publique.fr, fiche « Comment définir le Parlement ? »"
+    },
+    {
+      "id": "pol-ins-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Dans quel palais siège le Sénat ?",
+      "choix": [
+        "Le palais du Luxembourg",
+        "Le Palais-Royal",
+        "Le palais de l’Élysée",
+        "Le palais Bourbon"
+      ],
+      "juste": 0,
+      "explication": "Le palais Bourbon, c’est celui de l’Assemblée nationale.",
+      "source": "Vie-publique.fr, fiche « Comment définir le Parlement ? »"
+    },
+    {
+      "id": "pol-ins-0007",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Si le président de la République ne peut plus exercer ses fonctions, qui le remplace ?",
+      "choix": [
+        "Le Premier ministre",
+        "Le président de l’Assemblée nationale",
+        "Le président du Sénat",
+        "Le ministre de l’Intérieur"
+      ],
+      "juste": 2,
+      "explication": "Il assure l’intérim, mais il ne peut ni dissoudre l’Assemblée nationale, ni lancer un référendum.",
+      "source": "Élysée, elysee.fr, « Le Président dans la Constitution »"
+    },
+    {
+      "id": "pol-ins-0008",
+      "type": "pastilles",
+      "niveau": "difficile",
+      "q": "Lesquels de ces pouvoirs appartiennent au président de la République ?",
+      "choix": [
+        "Dissoudre l’Assemblée nationale",
+        "Voter le budget",
+        "Promulguer les lois",
+        "Dissoudre le Sénat",
+        "Accorder une grâce"
+      ],
+      "justes": [
+        0,
+        2,
+        4
+      ],
+      "explication": "Le Sénat est la seule chambre que le président ne peut pas dissoudre. Le budget, lui, est voté par le Parlement.",
+      "source": "Élysée, elysee.fr, « Le Président dans la Constitution » ; Vie-publique.fr, fiche « Comment définir le Parlement ? »"
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "id": "politique-1-6",
+  "theme": "politique",
+  "etape": 1,
+  "lecon": 6,
+  "titre": "Épreuve du Manant",
+  "intro": "Douze questions pour devenir Échevin. La pie a déjà choisi la couleur de ton écharpe.",
+  "epreuve": true,
+  "questions": [
+    {
+      "id": "pol-ep1-0001",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Qui a écrit De l’esprit des lois, en 1748 ?",
+      "choix": [
+        "Montesquieu",
+        "Voltaire",
+        "Rousseau",
+        "Diderot"
+      ],
+      "juste": 0,
+      "explication": "Le livre paraît sans nom d’auteur. Trois ans plus tard, le pape en interdit la lecture.",
+      "source": "Larousse, encyclopédie en ligne, article « Montesquieu »"
+    },
+    {
+      "id": "pol-ep1-0002",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Quel philosophe né à Genève publie Du contrat social en 1762 ?",
+      "choix": [
+        "Voltaire",
+        "Jean-Jacques Rousseau",
+        "Montesquieu",
+        "Denis Diderot"
+      ],
+      "juste": 1,
+      "explication": "Le livre est condamné dès sa sortie, et Rousseau doit quitter la France. Ses cendres entrent au Panthéon en 1794.",
+      "source": "Larousse, encyclopédie en ligne, article « Jean-Jacques Rousseau »"
+    },
+    {
+      "id": "pol-ep1-0003",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "De quelle ville Machiavel, l’auteur du Prince, était-il l’un des secrétaires ?",
+      "choix": [
+        "Rome",
+        "Venise",
+        "Milan",
+        "Florence"
+      ],
+      "juste": 3,
+      "explication": "Il écrit Le Prince en 1513, après le retour des Médicis au pouvoir, et le dédie à l’un d’eux.",
+      "source": "Herodote.net, « Machiavel (1469-1527) »"
+    },
+    {
+      "id": "pol-ep1-0004",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Complète l’article premier de la Déclaration de 1789 : « Les hommes naissent et demeurent libres et… »",
+      "choix": [
+        "maîtres d’eux-mêmes",
+        "frères de cœur",
+        "égaux en droits",
+        "soumis à la loi"
+      ],
+      "juste": 2,
+      "explication": "La Déclaration compte dix-sept articles, votés du 20 au 26 août 1789.",
+      "source": "Déclaration des droits de l’homme et du citoyen du 26 août 1789, article premier ; Élysée, elysee.fr"
+    },
+    {
+      "id": "pol-ep1-0005",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Qui a écrit Le Capital ?",
+      "choix": [
+        "Friedrich Engels",
+        "Adam Smith",
+        "Karl Marx",
+        "Victor Hugo"
+      ],
+      "juste": 2,
+      "explication": "Le premier livre paraît en 1867. Avec Engels, Marx avait déjà écrit le Manifeste du parti communiste, en 1848.",
+      "source": "Larousse, dictionnaire du collège, article « Marx (Karl) »"
+    },
+    {
+      "id": "pol-ep1-0006",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Pour combien de temps un sénateur est-il élu ?",
+      "choix": [
+        "Neuf ans",
+        "Six ans",
+        "Trois ans",
+        "Cinq ans"
+      ],
+      "juste": 1,
+      "explication": "Tous les trois ans, on renouvelle la moitié du Sénat.",
+      "source": "Vie-publique.fr, fiche « Comment définir le Parlement ? »"
+    },
+    {
+      "id": "pol-ep1-0007",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "En finance, qu’est-ce qu’une obligation ?",
+      "choix": [
+        "Un impôt",
+        "Une part d’une entreprise",
+        "Une amende",
+        "Une part d’un emprunt"
+      ],
+      "juste": 3,
+      "explication": "Celui qui achète une obligation prête de l’argent, par exemple à un État. L’action, elle, rend propriétaire.",
+      "source": "Ministère de l’Économie, economie.gouv.fr, Facileco, « Dico de l’éco »"
+    },
+    {
+      "id": "pol-ep1-0008",
+      "type": "qcm",
+      "niveau": "moyen",
+      "q": "Le 9 mai, c’est la Journée de l’Europe. Quel événement de 1950 rappelle-t-elle ?",
+      "choix": [
+        "La déclaration de Robert Schuman",
+        "La signature des traités de Rome",
+        "La naissance de l’euro",
+        "La première élection du Parlement européen"
+      ],
+      "juste": 0,
+      "explication": "Un an plus tard, six pays mettent en commun leur charbon et leur acier.",
+      "source": "Office des publications de l’Union européenne, « Découvrons l’Europe ! »"
+    },
+    {
+      "id": "pol-ep1-0009",
+      "type": "qcm",
+      "niveau": "difficile",
+      "q": "Combien de membres sont nommés au Conseil constitutionnel ?",
+      "choix": [
+        "Neuf",
+        "Vingt",
+        "Douze",
+        "Cinq"
+      ],
+      "juste": 0,
+      "explication": "Ils sont nommés pour neuf ans, une seule fois. Les anciens présidents de la République peuvent aussi y siéger.",
+      "source": "Vie-publique.fr, fiche « Quelle est la composition du Conseil constitutionnel ? »"
+    },
+    {
+      "id": "pol-ep1-0010",
+      "type": "qcm",
+      "niveau": "difficile",
+      "q": "Dans quel dialogue Platon raconte-t-il l’allégorie de la caverne ?",
+      "choix": [
+        "Ménon",
+        "Le Banquet",
+        "La République",
+        "Phédon"
+      ],
+      "juste": 2,
+      "explication": "Des prisonniers enchaînés prennent des ombres pour la réalité. Celui qui sort et revient leur raconter se fait moquer.",
+      "source": "Larousse, encyclopédie en ligne, article « Platon »"
+    },
+    {
+      "id": "pol-ep1-0011",
+      "type": "molette",
+      "niveau": "difficile",
+      "q": "Combien de députés siègent à l’Assemblée nationale ?",
+      "min": 400,
+      "max": 700,
+      "pas": 1,
+      "juste": 577,
+      "tolerance": 5,
+      "explication": "Ils sont 577, contre 348 sénateurs.",
+      "source": "Vie-publique.fr, fiche « Comment définir le Parlement ? »"
+    },
+    {
+      "id": "pol-ep1-0012",
+      "type": "ordre",
+      "niveau": "difficile",
+      "q": "Remets les étapes d’une loi dans l’ordre.",
+      "elements": [
+        "Le texte est déposé",
+        "La commission l’examine",
+        "Les parlementaires le votent en séance",
+        "Le président le promulgue",
+        "Le Journal officiel le publie"
+      ],
+      "explication": "Entre le vote et la promulgation, on peut aussi demander l’avis du Conseil constitutionnel.",
+      "source": "Vie-publique.fr, fiche « Quelles sont les étapes du vote d’une loi ? »"
+    }
+  ]
+}
